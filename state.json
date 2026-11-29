@@ -16,13 +16,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795863675000,
+      "last_login": 1795979048000,
       "level": 13,
       "professions": {
         "Cooking": 1,
         "Enchanting": 43,
         "First Aid": 21,
-        "Tailoring": 95
+        "Tailoring": 96
       },
       "race": "Orc",
       "raids": {},
@@ -582,18 +582,19 @@
     "us:bocus-cho": {
       "achievements": {
         "61994": "Novice Mage",
+        "62006": "Novice Shaman",
         "728": "Explore Durotar"
       },
       "boss_kills": {},
       "class": "Rogue",
       "dungeons": {},
       "gear": {},
-      "last_login": 1795356398000,
+      "last_login": 1795961973000,
       "level": 14,
       "professions": {
-        "Alchemy": 62,
+        "Alchemy": 63,
         "Cooking": 1,
-        "First Aid": 50,
+        "First Aid": 74,
         "Herbalism": 79
       },
       "race": "Undead",
@@ -966,7 +967,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795950305000,
+      "last_login": 1795976153000,
       "level": 28,
       "professions": {
         "Blacksmithing": 151,
@@ -1161,12 +1162,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795581414000,
+      "last_login": 1795977351000,
       "level": 28,
       "professions": {
         "Cooking": 1,
-        "Engineering": 122,
-        "Mining": 120
+        "Engineering": 125,
+        "Mining": 123
       },
       "race": "Troll",
       "raids": {},
@@ -1183,7 +1184,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10126,
+          "raw": 10226,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1208,7 +1209,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10076,
+          "raw": 10363,
           "tier": 5
         },
         "Powderfuse": {
@@ -1221,19 +1222,14 @@
           "raw": 4095,
           "tier": 4
         },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6476,
+          "raw": 6576,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3850,
+          "raw": 4062,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -1244,20 +1240,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 24,
-        "deaths": 42,
-        "drinks": 129,
-        "flights": 54,
+        "critters": 27,
+        "deaths": 43,
+        "drinks": 131,
+        "flights": 59,
         "food": 11,
         "health_potions": 17,
         "hearths": 16,
         "honorable_kills": 163,
-        "killing_blows": 1180,
+        "killing_blows": 1226,
         "mana_potions": 4,
-        "mobs": 2072,
-        "quests": 194
+        "mobs": 2117,
+        "quests": 199
       },
-      "xp": 3040
+      "xp": 15652
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2018,7 +2014,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795925025000,
+      "last_login": 1795983271000,
       "level": 18,
       "professions": {
         "Alchemy": 74,
@@ -2058,16 +2054,16 @@
         "critters": 1,
         "deaths": 19,
         "drinks": 13,
-        "flights": 10,
+        "flights": 11,
         "food": 12,
         "health_potions": 9,
         "hearths": 8,
-        "killing_blows": 670,
+        "killing_blows": 671,
         "mana_potions": 6,
-        "mobs": 833,
+        "mobs": 834,
         "quests": 115
       },
-      "xp": 17435
+      "xp": 17487
     },
     "us:pocus-below": {
       "achievements": {
