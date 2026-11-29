@@ -878,7 +878,9 @@
         "62000": "Novice Priest",
         "62001": "Experienced Priest",
         "62002": "Master Priest",
+        "62003": "Novice Rogue",
         "62015": "Journeyman Blacksmith",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62032": "Experienced Spelunker",
@@ -918,7 +920,9 @@
         "Explore Un'Goro Crater",
         "Master Priest",
         "Novice Paladin",
-        "Journeyman Blacksmith"
+        "Journeyman Blacksmith",
+        "Journeyman Leatherworker",
+        "Novice Rogue"
       ],
       "gear": {
         "12994": {
@@ -962,7 +966,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795575457000,
+      "last_login": 1795950305000,
       "level": 28,
       "professions": {
         "Blacksmithing": 151,
@@ -2014,11 +2018,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795559154000,
+      "last_login": 1795925025000,
       "level": 18,
       "professions": {
         "Alchemy": 74,
-        "Herbalism": 81
+        "Herbalism": 88
       },
       "race": "Undead",
       "raids": {},
@@ -2030,40 +2034,40 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2803,
+          "raw": 2891,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3122,
+          "raw": 3210,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1491,
+          "raw": 1578,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11343,
+          "raw": 11693,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
         "critters": 1,
-        "deaths": 15,
-        "drinks": 9,
-        "flights": 8,
-        "food": 8,
+        "deaths": 19,
+        "drinks": 13,
+        "flights": 10,
+        "food": 12,
         "health_potions": 9,
         "hearths": 8,
-        "killing_blows": 633,
+        "killing_blows": 670,
         "mana_potions": 6,
-        "mobs": 790,
-        "quests": 110
+        "mobs": 833,
+        "quests": 115
       },
-      "xp": 3912
+      "xp": 17435
     },
     "us:pocus-below": {
       "achievements": {
@@ -2478,7 +2482,9 @@
         "62000": "Novice Priest",
         "62001": "Experienced Priest",
         "62002": "Master Priest",
+        "62003": "Novice Rogue",
         "62015": "Journeyman Blacksmith",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62032": "Experienced Spelunker",
