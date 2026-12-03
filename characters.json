@@ -41,7 +41,8 @@
     {
       "name": "Simon",
       "characters": [
-        { "name": "Arnim", "surname": "Rath" }
+        { "name": "Arnim", "surname": "Rath" },
+        { "name": "Falas", "surname": "Glenranger" }
       ]
     },
     {
