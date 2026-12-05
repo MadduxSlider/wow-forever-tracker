@@ -328,6 +328,10 @@
           "name": "Forsaken Greataxe",
           "quality": "RARE"
         },
+        "267369": {
+          "name": "Wolfsbane",
+          "quality": "RARE"
+        },
         "270018": {
           "name": "Hammerbone",
           "quality": "RARE"
@@ -365,7 +369,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796447076000,
+      "last_login": 1796490240000,
       "level": 29,
       "professions": {
         "Blacksmithing": 125,
@@ -389,7 +393,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5963,
+          "raw": 6107,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -399,7 +403,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 700,
           "tier": 3
         },
         "Everlook": {
@@ -413,9 +417,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8802,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9002,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -429,12 +433,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5750,
+          "raw": 5893,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16960,
+          "raw": 17478,
           "tier": 5
         }
       },
@@ -443,15 +447,15 @@
         "critters": 56,
         "deaths": 4,
         "drinks": 28,
-        "flights": 87,
+        "flights": 89,
         "food": 43,
         "health_potions": 14,
         "hearths": 47,
-        "killing_blows": 2880,
-        "mobs": 3918,
-        "quests": 306
+        "killing_blows": 2937,
+        "mobs": 3990,
+        "quests": 311
       },
-      "xp": 31941
+      "xp": 38701
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1426,11 +1430,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796332787000,
+      "last_login": 1796480317000,
       "level": 29,
       "professions": {
         "Cooking": 1,
-        "Engineering": 150,
+        "Engineering": 151,
         "Mining": 125
       },
       "race": "Troll",
@@ -1446,7 +1450,7 @@
           "raw": 2297,
           "tier": 3
         },
-        "Darkspear Raiders": {
+        "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 0,
           "tier": 3
@@ -1471,11 +1475,6 @@
           "raw": 2297,
           "tier": 3
         },
-        "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Gadgetzan": {
           "name": "Neutral",
           "raw": 2297,
@@ -1498,7 +1497,7 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 50,
+          "raw": 300,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -1519,20 +1518,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 48,
-        "deaths": 51,
-        "drinks": 142,
-        "flights": 65,
+        "critters": 49,
+        "deaths": 55,
+        "drinks": 143,
+        "flights": 66,
         "food": 11,
         "health_potions": 17,
         "hearths": 18,
-        "honorable_kills": 185,
-        "killing_blows": 1370,
+        "honorable_kills": 237,
+        "killing_blows": 1379,
         "mana_potions": 5,
-        "mobs": 2438,
-        "quests": 205
+        "mobs": 2445,
+        "quests": 206
       },
-      "xp": 10668
+      "xp": 13018
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2641,25 +2640,25 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796439746000,
-      "level": 22,
+      "last_login": 1796493166000,
+      "level": 24,
       "professions": {
-        "Blacksmithing": 92,
+        "Blacksmithing": 95,
         "Cooking": 1,
-        "First Aid": 100,
-        "Mining": 113
+        "First Aid": 104,
+        "Mining": 124
       },
       "race": "Orc",
       "raids": {},
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1012,
+          "raw": 1387,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8381,
+          "raw": 8956,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2669,53 +2668,53 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1012,
+          "raw": 1387,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1012,
+          "raw": 1387,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11168,
+          "raw": 12287,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1012,
+          "raw": 1387,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1925,
+          "raw": 2675,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4826,
+          "raw": 6132,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2742,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3242,
+          "tier": 4
         }
       },
       "spec": "Fury",
       "stats": {
         "critters": 1,
-        "deaths": 11,
-        "flights": 11,
+        "deaths": 13,
+        "flights": 13,
         "food": 1,
-        "health_potions": 3,
-        "hearths": 7,
-        "killing_blows": 767,
-        "mobs": 1109,
-        "quests": 129
+        "health_potions": 4,
+        "hearths": 9,
+        "killing_blows": 934,
+        "mobs": 1298,
+        "quests": 156
       },
-      "xp": 5141
+      "xp": 12437
     },
     "us:shae-theslay": {
       "achievements": {},
