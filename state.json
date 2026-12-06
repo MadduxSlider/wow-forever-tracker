@@ -540,13 +540,15 @@
     },
     "us:boat-show": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
         "1092": {
@@ -613,7 +615,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796434847000,
+      "last_login": 1796506234000,
       "level": 25,
       "professions": {
         "Cooking": 1,
@@ -686,13 +688,15 @@
     },
     "us:bocus-cho": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
         "15027": {
@@ -716,7 +720,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796435028000,
+      "last_login": 1796506286000,
       "level": 18,
       "professions": {
         "Alchemy": 150,
@@ -793,13 +797,15 @@
     },
     "us:cora-avatar": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
         "1092": {
@@ -887,7 +893,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796434794000,
+      "last_login": 1796506182000,
       "level": 32,
       "professions": {
         "Cooking": 130,
@@ -2588,13 +2594,15 @@
     },
     "us:pocus-below": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
         "15027": {
@@ -2610,6 +2618,10 @@
       },
       "class": "Warrior",
       "dungeons": {},
+      "earned_achievements": [
+        "Explore Stonetalon Mountains",
+        "Novice Warrior"
+      ],
       "gear": {
         "14147": {
           "name": "Cavedweller Bracers",
@@ -2640,13 +2652,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796493166000,
-      "level": 24,
+      "last_login": 1796505983000,
+      "level": 25,
       "professions": {
         "Blacksmithing": 95,
         "Cooking": 1,
-        "First Aid": 104,
-        "Mining": 124
+        "First Aid": 107,
+        "Mining": 133
       },
       "race": "Orc",
       "raids": {},
@@ -2657,9 +2669,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8956,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9143,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -2678,7 +2690,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12287,
+          "raw": 12400,
           "tier": 5
         },
         "Powderfuse": {
@@ -2693,12 +2705,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6132,
+          "raw": 6507,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3242,
+          "raw": 3355,
           "tier": 4
         }
       },
@@ -2706,15 +2718,15 @@
       "stats": {
         "critters": 1,
         "deaths": 13,
-        "flights": 13,
+        "flights": 16,
         "food": 1,
-        "health_potions": 4,
+        "health_potions": 6,
         "hearths": 9,
-        "killing_blows": 934,
-        "mobs": 1298,
-        "quests": 156
+        "killing_blows": 1014,
+        "mobs": 1378,
+        "quests": 161
       },
-      "xp": 12437
+      "xp": 1151
     },
     "us:shae-theslay": {
       "achievements": {},
@@ -2998,13 +3010,15 @@
     },
     "cora": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "mounts": {}
     },
