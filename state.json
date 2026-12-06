@@ -893,7 +893,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796506182000,
+      "last_login": 1796525116000,
       "level": 32,
       "professions": {
         "Cooking": 130,
@@ -917,7 +917,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11200,
+          "raw": 11406,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -942,7 +942,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12668,
+          "raw": 12875,
           "tier": 5
         },
         "Powderfuse": {
@@ -957,29 +957,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8202,
+          "raw": 8633,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5292,
+          "raw": 5892,
           "tier": 4
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 44,
+        "critters": 45,
         "deaths": 19,
-        "drinks": 421,
+        "drinks": 458,
         "flights": 32,
-        "food": 76,
+        "food": 80,
         "health_potions": 13,
-        "hearths": 22,
-        "killing_blows": 1434,
-        "mobs": 2991,
-        "quests": 214
+        "hearths": 23,
+        "killing_blows": 1520,
+        "mobs": 3087,
+        "quests": 222
       },
-      "xp": 4508
+      "xp": 37846
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
