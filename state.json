@@ -369,14 +369,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796490240000,
-      "level": 29,
+      "last_login": 1796592539000,
+      "level": 30,
       "professions": {
-        "Blacksmithing": 125,
+        "Blacksmithing": 133,
         "Cooking": 150,
         "First Aid": 150,
-        "Fishing": 136,
-        "Mining": 143
+        "Fishing": 150,
+        "Mining": 154
       },
       "race": "Undead",
       "raids": {},
@@ -393,7 +393,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6107,
+          "raw": 6145,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -418,7 +418,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9002,
+          "raw": 9152,
           "tier": 5
         },
         "Powderfuse": {
@@ -433,29 +433,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5893,
+          "raw": 5931,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17478,
+          "raw": 17516,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 56,
+        "critters": 57,
         "deaths": 4,
-        "drinks": 28,
-        "flights": 89,
+        "drinks": 29,
+        "flights": 96,
         "food": 43,
         "health_potions": 14,
         "hearths": 47,
-        "killing_blows": 2937,
-        "mobs": 3990,
-        "quests": 311
+        "killing_blows": 2988,
+        "mobs": 4052,
+        "quests": 312
       },
-      "xp": 38701
+      "xp": 4079
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -720,13 +720,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796565682000,
-      "level": 18,
+      "last_login": 1796592376000,
+      "level": 20,
       "professions": {
         "Alchemy": 150,
         "Cooking": 1,
         "First Aid": 80,
-        "Herbalism": 117
+        "Herbalism": 132
       },
       "race": "Undead",
       "raids": {},
@@ -738,13 +738,13 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 832,
+          "raw": 997,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2735,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3003,
+          "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -753,52 +753,52 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 832,
+          "raw": 997,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 832,
+          "raw": 997,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3260,
+          "raw": 3772,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 832,
+          "raw": 997,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1165,
+          "raw": 1495,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1553,
+          "raw": 2047,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10231,
+          "raw": 10937,
           "tier": 5
         }
       },
       "spec": "Combat",
       "stats": {
-        "deaths": 11,
-        "flights": 8,
-        "food": 2,
-        "health_potions": 3,
+        "deaths": 12,
+        "flights": 9,
+        "food": 3,
+        "health_potions": 4,
         "hearths": 7,
-        "killing_blows": 617,
-        "mobs": 759,
-        "quests": 113
+        "killing_blows": 737,
+        "mobs": 882,
+        "quests": 130
       },
-      "xp": 9810
+      "xp": 6933
     },
     "us:cora-avatar": {
       "achievements": {
@@ -1226,7 +1226,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796559773000,
+      "last_login": 1796585478000,
       "level": 32,
       "professions": {
         "Blacksmithing": 185,
@@ -1610,6 +1610,10 @@
           "name": "Heavehammer",
           "quality": "RARE"
         },
+        "273084": {
+          "name": "Cloak of Hermitic Bliss",
+          "quality": "RARE"
+        },
         "273456": {
           "name": "Cell Keeper's Claws",
           "quality": "RARE"
@@ -1627,13 +1631,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796455719000,
+      "last_login": 1796595850000,
       "level": 31,
       "professions": {
         "Alchemy": 141,
         "Cooking": 166,
         "First Aid": 91,
-        "Fishing": 152,
+        "Fishing": 156,
         "Herbalism": 152
       },
       "race": "Tauren",
@@ -1652,6 +1656,11 @@
         "Cenarion Circle": {
           "name": "Neutral",
           "raw": 2960,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -1708,18 +1717,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 53,
-        "deaths": 60,
+        "deaths": 61,
         "drinks": 12,
-        "flights": 16,
-        "food": 44,
+        "flights": 17,
+        "food": 46,
         "health_potions": 35,
-        "hearths": 28,
+        "hearths": 29,
         "killing_blows": 1456,
         "mana_potions": 2,
         "mobs": 2793,
-        "quests": 222
+        "quests": 224
       },
-      "xp": 5978
+      "xp": 9452
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -2386,7 +2395,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796006614000,
+      "last_login": 1796599784000,
       "level": 28,
       "professions": {
         "Cooking": 1,
@@ -2472,7 +2481,7 @@
         "critters": 44,
         "deaths": 46,
         "drinks": 29,
-        "flights": 25,
+        "flights": 26,
         "food": 18,
         "health_potions": 10,
         "hearths": 8,
