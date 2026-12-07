@@ -1648,14 +1648,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796595850000,
+      "last_login": 1796670117000,
       "level": 31,
       "professions": {
-        "Alchemy": 141,
-        "Cooking": 166,
-        "First Aid": 91,
-        "Fishing": 156,
-        "Herbalism": 152
+        "Alchemy": 147,
+        "Cooking": 197,
+        "First Aid": 101,
+        "Fishing": 161,
+        "Herbalism": 153
       },
       "race": "Tauren",
       "raids": {},
@@ -1675,14 +1675,9 @@
           "raw": 2960,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6422,
+          "raw": 6453,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -1707,7 +1702,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8447,
+          "raw": 8497,
           "tier": 4
         },
         "Powderfuse": {
@@ -1722,12 +1717,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12371,
+          "raw": 12477,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4578,
+          "raw": 4610,
           "tier": 4
         }
       },
@@ -1736,16 +1731,16 @@
         "critters": 53,
         "deaths": 61,
         "drinks": 12,
-        "flights": 17,
-        "food": 46,
+        "flights": 18,
+        "food": 47,
         "health_potions": 35,
-        "hearths": 29,
-        "killing_blows": 1456,
+        "hearths": 30,
+        "killing_blows": 1457,
         "mana_potions": 2,
-        "mobs": 2793,
-        "quests": 224
+        "mobs": 2794,
+        "quests": 226
       },
-      "xp": 9452
+      "xp": 12844
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -2088,14 +2083,14 @@
       "class": "Rogue",
       "dungeons": {},
       "gear": {},
-      "last_login": 1796608270000,
-      "level": 14,
+      "last_login": 1796662051000,
+      "level": 16,
       "professions": {
-        "Cooking": 30,
-        "First Aid": 70,
+        "Cooking": 71,
+        "First Aid": 74,
         "Fishing": 1,
-        "Herbalism": 62,
-        "Skinning": 85
+        "Herbalism": 85,
+        "Skinning": 111
       },
       "race": "Undead",
       "raids": {},
@@ -2107,36 +2102,36 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2180,
+          "raw": 2336,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2180,
+          "raw": 2336,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 680,
+          "raw": 836,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9005,
+          "raw": 9730,
           "tier": 5
         }
       },
       "spec": "Assassination",
       "stats": {
         "deaths": 3,
-        "flights": 2,
-        "food": 8,
-        "health_potions": 4,
-        "killing_blows": 509,
-        "mobs": 523,
-        "quests": 77
+        "flights": 5,
+        "food": 11,
+        "health_potions": 5,
+        "killing_blows": 633,
+        "mobs": 648,
+        "quests": 86
       },
-      "xp": 6453
+      "xp": 5154
     },
     "us:hefe-weizenson": {
       "achievements": {
