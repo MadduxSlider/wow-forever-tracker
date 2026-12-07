@@ -273,7 +273,8 @@
     },
     "us:bannick-greymont": {
       "achievements": {
-        "61997": "Novice Paladin"
+        "61997": "Novice Paladin",
+        "62031": "Novice Spelunker"
       },
       "boss_kills": {
         "1092": {
@@ -291,6 +292,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -305,7 +311,8 @@
       "class": "Paladin",
       "dungeons": {},
       "earned_achievements": [
-        "Novice Paladin"
+        "Novice Paladin",
+        "Novice Spelunker"
       ],
       "gear": {
         "14147": {
@@ -348,12 +355,20 @@
           "name": "Satyrskin Cloak",
           "quality": "RARE"
         },
+        "273028": {
+          "name": "Reliquary Mantle",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
         },
         "273646": {
           "name": "Half-Eaten Boots",
+          "quality": "RARE"
+        },
+        "273846": {
+          "name": "Twilight Lord Girdle",
           "quality": "RARE"
         },
         "2870": {
@@ -367,16 +382,20 @@
         "6642": {
           "name": "Phantom Armor",
           "quality": "RARE"
+        },
+        "6906": {
+          "name": "Algae Fists",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796592539000,
+      "last_login": 1796612476000,
       "level": 30,
       "professions": {
-        "Blacksmithing": 133,
+        "Blacksmithing": 145,
         "Cooking": 150,
-        "First Aid": 150,
+        "First Aid": 161,
         "Fishing": 150,
-        "Mining": 154
+        "Mining": 158
       },
       "race": "Undead",
       "raids": {},
@@ -393,7 +412,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6145,
+          "raw": 6157,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -418,7 +437,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9152,
+          "raw": 9202,
           "tier": 5
         },
         "Powderfuse": {
@@ -433,29 +452,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5931,
+          "raw": 5943,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17516,
+          "raw": 17528,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 57,
-        "deaths": 4,
-        "drinks": 29,
-        "flights": 96,
-        "food": 43,
-        "health_potions": 14,
-        "hearths": 47,
-        "killing_blows": 2988,
-        "mobs": 4052,
-        "quests": 312
+        "critters": 59,
+        "deaths": 5,
+        "drinks": 51,
+        "flights": 99,
+        "food": 45,
+        "health_potions": 20,
+        "hearths": 51,
+        "killing_blows": 3090,
+        "mana_potions": 1,
+        "mobs": 4363,
+        "quests": 317
       },
-      "xp": 4079
+      "xp": 31088
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1370,6 +1390,7 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62021": "Journeyman Engineer",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -1391,7 +1412,7 @@
         },
         "6137": {
           "boss": "Aku'mai",
-          "count": 1,
+          "count": 2,
           "instance": "Blackfathom Deeps"
         },
         "63570": {
@@ -1410,7 +1431,8 @@
       "earned_achievements": [
         "Novice Shaman",
         "Explore Stonetalon Mountains",
-        "Journeyman Engineer"
+        "Journeyman Engineer",
+        "Novice Spelunker"
       ],
       "gear": {
         "10411": {
@@ -1446,12 +1468,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796480317000,
-      "level": 29,
+      "last_login": 1796607987000,
+      "level": 30,
       "professions": {
         "Cooking": 1,
         "Engineering": 151,
-        "Mining": 125
+        "Mining": 128
       },
       "race": "Troll",
       "raids": {},
@@ -1466,14 +1488,9 @@
           "raw": 2297,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10351,
+          "raw": 10507,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1483,7 +1500,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 550,
           "tier": 3
         },
         "Everlook": {
@@ -1498,7 +1515,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10488,
+          "raw": 10551,
           "tier": 5
         },
         "Powderfuse": {
@@ -1518,12 +1535,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6776,
+          "raw": 6820,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4487,
+          "raw": 4531,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -1534,20 +1551,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 49,
-        "deaths": 55,
-        "drinks": 143,
-        "flights": 66,
+        "critters": 51,
+        "deaths": 60,
+        "drinks": 170,
+        "flights": 73,
         "food": 11,
         "health_potions": 17,
-        "hearths": 18,
+        "hearths": 19,
         "honorable_kills": 237,
-        "killing_blows": 1379,
+        "killing_blows": 1518,
         "mana_potions": 5,
-        "mobs": 2445,
-        "quests": 206
+        "mobs": 2759,
+        "quests": 214
       },
-      "xp": 13018
+      "xp": 30012
     },
     "us:dio-nysus": {
       "achievements": {
@@ -1914,8 +1931,16 @@
           "name": "Stormrider's Leather Hood",
           "quality": "RARE"
         },
+        "252523": {
+          "name": "Mender's Leather Belt",
+          "quality": "RARE"
+        },
         "270043": {
           "name": "Dreamer's Chestguard",
+          "quality": "RARE"
+        },
+        "271767": {
+          "name": "Healer's Staff",
           "quality": "RARE"
         },
         "272998": {
@@ -1951,7 +1976,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796442145000,
+      "last_login": 1796605729000,
       "level": 33,
       "professions": {
         "Cooking": 181,
@@ -2039,34 +2064,38 @@
         "critters": 73,
         "deaths": 23,
         "drinks": 111,
-        "flights": 74,
+        "flights": 75,
         "food": 51,
         "health_potions": 15,
         "hearths": 23,
-        "killing_blows": 2414,
+        "killing_blows": 2450,
         "mana_potions": 12,
-        "mobs": 4354,
+        "mobs": 4390,
         "quests": 295
       },
-      "xp": 41421
+      "xp": 52973
     },
     "us:guy-noir": {
       "achievements": {
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
+        "62031": "Novice Spelunker",
+        "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
       "boss_kills": {},
       "class": "Rogue",
       "dungeons": {},
       "gear": {},
-      "last_login": 1796078499000,
+      "last_login": 1796608270000,
       "level": 14,
       "professions": {
         "Cooking": 30,
         "First Aid": 70,
-        "Herbalism": 56,
-        "Skinning": 82
+        "Fishing": 1,
+        "Herbalism": 62,
+        "Skinning": 85
       },
       "race": "Undead",
       "raids": {},
@@ -2078,23 +2107,23 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2167,
+          "raw": 2180,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2167,
+          "raw": 2180,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 667,
+          "raw": 680,
           "tier": 3
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8655,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9005,
+          "tier": 5
         }
       },
       "spec": "Assassination",
@@ -2103,11 +2132,11 @@
         "flights": 2,
         "food": 8,
         "health_potions": 4,
-        "killing_blows": 481,
-        "mobs": 495,
-        "quests": 72
+        "killing_blows": 509,
+        "mobs": 523,
+        "quests": 77
       },
-      "xp": 1547
+      "xp": 6453
     },
     "us:hefe-weizenson": {
       "achievements": {
@@ -2254,47 +2283,50 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
+        "62031": "Novice Spelunker",
+        "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
       "boss_kills": {},
       "class": "Druid",
       "dungeons": {},
       "gear": {},
-      "last_login": 1796078556000,
-      "level": 14,
+      "last_login": 1796606644000,
+      "level": 15,
       "professions": {
         "Alchemy": 92,
         "Cooking": 68,
         "First Aid": 58,
         "Fishing": 9,
-        "Herbalism": 77
+        "Herbalism": 79
       },
       "race": "Tauren",
       "raids": {},
       "reputations": {
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2210,
+          "raw": 2285,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3242,
+          "raw": 3292,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3242,
+          "raw": 3442,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8488,
+          "raw": 8538,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 773,
+          "raw": 823,
           "tier": 3
         }
       },
@@ -2306,11 +2338,11 @@
         "food": 9,
         "health_potions": 3,
         "hearths": 1,
-        "killing_blows": 451,
-        "mobs": 505,
-        "quests": 71
+        "killing_blows": 458,
+        "mobs": 512,
+        "quests": 74
       },
-      "xp": 10154
+      "xp": 1420
     },
     "us:meiji-restore": {
       "achievements": {
@@ -2395,11 +2427,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796599784000,
+      "last_login": 1796606454000,
       "level": 28,
       "professions": {
         "Cooking": 1,
-        "Leatherworking": 99,
+        "Leatherworking": 100,
         "Skinning": 150
       },
       "race": "Windshaper Skyborne",
@@ -2478,19 +2510,19 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 44,
-        "deaths": 46,
-        "drinks": 29,
-        "flights": 26,
+        "critters": 46,
+        "deaths": 47,
+        "drinks": 30,
+        "flights": 27,
         "food": 18,
         "health_potions": 10,
         "hearths": 8,
-        "killing_blows": 1422,
+        "killing_blows": 1449,
         "mana_potions": 7,
-        "mobs": 2576,
-        "quests": 201
+        "mobs": 2692,
+        "quests": 203
       },
-      "xp": 219
+      "xp": 22745
     },
     "us:nona-velsargres": {
       "achievements": {
@@ -2748,7 +2780,10 @@
       "xp": 1151
     },
     "us:shae-theslay": {
-      "achievements": {},
+      "achievements": {
+        "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist"
+      },
       "boss_kills": {
         "1092": {
           "boss": "Archmage Arugal",
@@ -2759,6 +2794,11 @@
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -2773,13 +2813,29 @@
       },
       "class": "Shaman",
       "dungeons": {},
+      "earned_achievements": [
+        "Journeyman Alchemist",
+        "Novice Shaman"
+      ],
       "gear": {
+        "10399": {
+          "name": "Blackened Defias Armor",
+          "quality": "RARE"
+        },
         "251534": {
           "name": "Gnarled Necromancer's Staff",
           "quality": "RARE"
         },
+        "270031": {
+          "name": "Dark Ritual Leggings",
+          "quality": "RARE"
+        },
         "271214": {
           "name": "Rotmender's Treads",
+          "quality": "RARE"
+        },
+        "271767": {
+          "name": "Healer's Staff",
           "quality": "RARE"
         },
         "272996": {
@@ -2809,12 +2865,20 @@
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
+        },
+        "6901": {
+          "name": "Glowing Thresher Cape",
+          "quality": "RARE"
+        },
+        "888": {
+          "name": "Naga Battle Gloves",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796186231000,
-      "level": 24,
+      "last_login": 1796609484000,
+      "level": 27,
       "professions": {
-        "Alchemy": 118,
+        "Alchemy": 157,
         "Cooking": 25,
         "First Aid": 102,
         "Fishing": 33,
@@ -2823,29 +2887,39 @@
       "race": "Windshaper Skyborne",
       "raids": {},
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1027,
+          "raw": 1077,
           "tier": 3
         },
         "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3807,
+          "tier": 4
+        },
+        "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2982,
+          "raw": 2000,
           "tier": 3
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 1250,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1027,
+          "raw": 1077,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1027,
+          "raw": 1077,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -2855,28 +2929,28 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3676,
+          "raw": 4088,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1027,
+          "raw": 1077,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1555,
+          "raw": 1655,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4540,
+          "raw": 5077,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2853,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3116,
+          "tier": 4
         },
         "Windshapers": {
           "name": "Friendly",
@@ -2886,19 +2960,19 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 29,
-        "deaths": 16,
-        "drinks": 45,
-        "flights": 43,
-        "food": 10,
-        "health_potions": 14,
-        "hearths": 18,
-        "killing_blows": 863,
-        "mana_potions": 15,
-        "mobs": 1754,
-        "quests": 176
+        "critters": 31,
+        "deaths": 17,
+        "drinks": 72,
+        "flights": 52,
+        "food": 11,
+        "health_potions": 18,
+        "hearths": 19,
+        "killing_blows": 957,
+        "mana_potions": 22,
+        "mobs": 2176,
+        "quests": 196
       },
-      "xp": 8572
+      "xp": 20971
     },
     "us:tired-mexican": {
       "achievements": {
@@ -3045,6 +3119,7 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62021": "Journeyman Engineer",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -3052,7 +3127,8 @@
     },
     "evan": {
       "achievements": {
-        "61997": "Novice Paladin"
+        "61997": "Novice Paladin",
+        "62031": "Novice Spelunker"
       },
       "mounts": {
         "3111": "Cerulean Prideclaw",
@@ -3079,7 +3155,10 @@
       }
     },
     "kiki": {
-      "achievements": {},
+      "achievements": {
+        "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist"
+      },
       "mounts": {
         "3111": "Cerulean Prideclaw"
       }
@@ -3145,33 +3224,39 @@
         "achievements": 0,
         "clears": {},
         "epics": [],
-        "level": 13,
+        "level": 17,
         "professions": {
           "Cooking": 1,
-          "Enchanting": 43,
-          "First Aid": 21,
-          "Tailoring": 96
+          "Enchanting": 53,
+          "First Aid": 51,
+          "Tailoring": 102
         },
         "rep": {
-          "Darkspear Trolls": 7017,
-          "Orgrimmar": 8305,
-          "Ratchet": 900,
-          "Thunder Bluff": 3187,
-          "Undercity": 587
+          "Booty Bay": 525,
+          "Darkspear Trolls": 7805,
+          "Everlook": 525,
+          "Gadgetzan": 525,
+          "Orgrimmar": 9636,
+          "Powderfuse": 525,
+          "Ratchet": 950,
+          "Thunder Bluff": 3806,
+          "Undercity": 1287
         },
         "stats": {
-          "deaths": 5,
+          "deaths": 9,
+          "drinks": 1,
+          "flights": 5,
           "food": 6,
-          "health_potions": 5,
-          "hearths": 3,
-          "killing_blows": 246,
-          "mobs": 287,
-          "quests": 59
+          "health_potions": 6,
+          "hearths": 5,
+          "killing_blows": 431,
+          "mobs": 578,
+          "quests": 91
         },
-        "xp": 994
+        "xp": 498
       },
       "us:arnim-rath": {
-        "achievements": 2,
+        "achievements": 4,
         "clears": {
           "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
@@ -3179,199 +3264,211 @@
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 29,
+        "level": 33,
         "professions": {
           "Cooking": 225,
-          "Enchanting": 137,
-          "First Aid": 80,
+          "Enchanting": 165,
+          "First Aid": 112,
           "Fishing": 225,
-          "Tailoring": 94
+          "Tailoring": 113
         },
         "rep": {
-          "Argent Dawn": 1050,
+          "Argent Dawn": 1250,
           "Booty Bay": 1443,
-          "Darkspear Trolls": 5116,
+          "Darkspear Trolls": 6222,
           "Durotar Supply and Logistics": 2000,
-          "Earthen Ring": 250,
+          "Earthen Ring": 550,
           "Everlook": 1443,
           "Gadgetzan": 1443,
-          "Orgrimmar": 7317,
+          "Orgrimmar": 8161,
           "Powderfuse": 1443,
           "Ratchet": 2386,
-          "Thunder Bluff": 4771,
-          "Undercity": 13243
+          "Thunder Bluff": 5965,
+          "Undercity": 15681
         },
         "stats": {
-          "critters": 26,
-          "deaths": 26,
-          "flights": 38,
-          "food": 68,
-          "hearths": 29,
+          "critters": 27,
+          "deaths": 36,
+          "drinks": 9,
+          "flights": 49,
+          "food": 85,
+          "health_potions": 1,
+          "hearths": 38,
           "honorable_kills": 1,
-          "killing_blows": 1486,
+          "killing_blows": 2000,
           "mana_potions": 1,
-          "mobs": 2555,
-          "quests": 243
+          "mobs": 3193,
+          "quests": 281
         },
-        "xp": 28562
+        "xp": 15563
       },
       "us:bannick-greymont": {
-        "achievements": 1,
+        "achievements": 2,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 3,
           "The Deadmines": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 27,
+        "level": 30,
         "professions": {
-          "Blacksmithing": 125,
-          "Cooking": 132,
-          "First Aid": 150,
-          "Fishing": 118,
-          "Mining": 142
+          "Blacksmithing": 145,
+          "Cooking": 150,
+          "First Aid": 161,
+          "Fishing": 150,
+          "Mining": 158
         },
         "rep": {
           "Argent Dawn": 1050,
-          "Booty Bay": 2031,
-          "Darkspear Trolls": 4863,
+          "Booty Bay": 2294,
+          "Darkspear Trolls": 6157,
           "Durotar Supply and Logistics": 2000,
-          "Earthen Ring": 200,
-          "Everlook": 2031,
-          "Gadgetzan": 2031,
-          "Orgrimmar": 7290,
-          "Powderfuse": 2031,
-          "Ratchet": 3563,
-          "Thunder Bluff": 4256,
-          "Undercity": 15166
+          "Earthen Ring": 700,
+          "Everlook": 2294,
+          "Gadgetzan": 2294,
+          "Orgrimmar": 9202,
+          "Powderfuse": 2294,
+          "Ratchet": 4088,
+          "Thunder Bluff": 5943,
+          "Undercity": 17528
         },
         "stats": {
-          "critters": 48,
-          "deaths": 3,
-          "drinks": 26,
-          "flights": 62,
-          "food": 43,
-          "health_potions": 13,
-          "hearths": 42,
-          "killing_blows": 2421,
-          "mobs": 3473,
-          "quests": 257
+          "critters": 59,
+          "deaths": 5,
+          "drinks": 51,
+          "flights": 99,
+          "food": 45,
+          "health_potions": 20,
+          "hearths": 51,
+          "killing_blows": 3090,
+          "mana_potions": 1,
+          "mobs": 4363,
+          "quests": 317
         },
-        "xp": 4074
+        "xp": 31088
       },
       "us:boat-show": {
         "achievements": 1,
         "clears": {
           "Ruins of Lordaeron": 1,
+          "Shadowfang Keep": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
         "level": 25,
         "professions": {
           "Cooking": 1,
-          "Leatherworking": 90,
-          "Skinning": 165
+          "Leatherworking": 150,
+          "Skinning": 176
         },
         "rep": {
           "Booty Bay": 1407,
-          "Darkspear Trolls": 8647,
+          "Darkspear Trolls": 8747,
           "Everlook": 1407,
           "Gadgetzan": 1407,
-          "Orgrimmar": 11547,
+          "Orgrimmar": 11647,
           "Powderfuse": 1407,
           "Ratchet": 2715,
-          "Thunder Bluff": 5735,
-          "Undercity": 3152
+          "Thunder Bluff": 5835,
+          "Undercity": 3552
         },
         "stats": {
-          "critters": 15,
+          "critters": 21,
           "deaths": 10,
           "drinks": 4,
-          "flights": 16,
+          "flights": 17,
           "food": 2,
           "health_potions": 3,
-          "hearths": 11,
-          "killing_blows": 892,
-          "mobs": 1406,
-          "quests": 161
+          "hearths": 12,
+          "killing_blows": 925,
+          "mobs": 1529,
+          "quests": 164
         },
-        "xp": 3187
+        "xp": 33392
       },
       "us:bocus-cho": {
-        "achievements": 0,
+        "achievements": 1,
         "clears": {},
         "epics": [],
-        "level": 14,
+        "level": 20,
         "professions": {
-          "Alchemy": 63,
+          "Alchemy": 150,
           "Cooking": 1,
-          "First Aid": 74,
-          "Herbalism": 79
+          "First Aid": 80,
+          "Herbalism": 132
         },
         "rep": {
           "Argent Dawn": 650,
-          "Darkspear Trolls": 2280,
-          "Orgrimmar": 2392,
-          "Thunder Bluff": 780,
-          "Undercity": 9142
+          "Booty Bay": 997,
+          "Darkspear Trolls": 3003,
+          "Durotar Supply and Logistics": 2000,
+          "Everlook": 997,
+          "Gadgetzan": 997,
+          "Orgrimmar": 3772,
+          "Powderfuse": 997,
+          "Ratchet": 1495,
+          "Thunder Bluff": 2047,
+          "Undercity": 10937
         },
         "stats": {
-          "deaths": 6,
-          "flights": 2,
-          "food": 2,
-          "health_potions": 2,
-          "hearths": 4,
-          "killing_blows": 396,
-          "mobs": 455,
-          "quests": 80
+          "deaths": 12,
+          "flights": 9,
+          "food": 3,
+          "health_potions": 4,
+          "hearths": 7,
+          "killing_blows": 737,
+          "mobs": 882,
+          "quests": 130
         },
-        "xp": 5538
+        "xp": 6933
       },
       "us:cora-avatar": {
-        "achievements": 1,
+        "achievements": 4,
         "clears": {
           "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 1,
+          "The Deadmines": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 29,
+        "level": 32,
         "professions": {
           "Cooking": 130,
-          "Enchanting": 100,
+          "Enchanting": 150,
           "First Aid": 98,
           "Fishing": 150,
-          "Tailoring": 107
+          "Tailoring": 125
         },
         "rep": {
           "Argent Dawn": 400,
           "Booty Bay": 1941,
-          "Darkspear Trolls": 11012,
+          "Darkspear Trolls": 11468,
           "Durotar Supply and Logistics": 2000,
           "Earthen Ring": 450,
           "Everlook": 1941,
           "Gadgetzan": 1941,
-          "Orgrimmar": 12481,
+          "Orgrimmar": 12937,
           "Powderfuse": 1941,
           "Ratchet": 3482,
-          "Thunder Bluff": 7940,
-          "Undercity": 4617
+          "Thunder Bluff": 8696,
+          "Undercity": 6142
         },
         "stats": {
-          "critters": 40,
-          "deaths": 18,
-          "drinks": 351,
-          "flights": 28,
-          "food": 67,
-          "health_potions": 11,
-          "hearths": 19,
-          "killing_blows": 1218,
-          "mobs": 2451,
-          "quests": 195
+          "critters": 45,
+          "deaths": 20,
+          "drinks": 478,
+          "flights": 32,
+          "food": 82,
+          "health_potions": 13,
+          "hearths": 23,
+          "killing_blows": 1561,
+          "mobs": 3128,
+          "quests": 224
         },
-        "xp": 33324
+        "xp": 53912
       },
       "us:d%C3%A6mon-targ%C3%A2ryen": {
         "achievements": 1,
@@ -3409,99 +3506,102 @@
         "xp": 185
       },
       "us:dahkniss-pally": {
-        "achievements": 10,
+        "achievements": 12,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 2,
           "The Deadmines": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 29,
+        "level": 32,
         "professions": {
-          "Blacksmithing": 151,
+          "Blacksmithing": 185,
           "Cooking": 21,
           "First Aid": 148,
           "Fishing": 54,
-          "Mining": 149
+          "Mining": 212
         },
         "rep": {
-          "Argent Dawn": 500,
-          "Booty Bay": 1297,
-          "Darkspear Trolls": 4510,
-          "Earthen Ring": 200,
-          "Everlook": 1297,
-          "Gadgetzan": 1297,
-          "Orgrimmar": 6628,
-          "Powderfuse": 1297,
-          "Ratchet": 2094,
-          "Thunder Bluff": 4356,
-          "Undercity": 13710
+          "Argent Dawn": 700,
+          "Bloodsail Buccaneers": -7250,
+          "Booty Bay": 1452,
+          "Darkspear Trolls": 5541,
+          "Earthen Ring": 1350,
+          "Everlook": 1374,
+          "Gadgetzan": 1374,
+          "Orgrimmar": 7322,
+          "Powderfuse": 1374,
+          "Ratchet": 2171,
+          "Thunder Bluff": 5268,
+          "Undercity": 14685
         },
         "stats": {
-          "critters": 42,
+          "critters": 43,
           "deaths": 9,
-          "drinks": 19,
-          "flights": 61,
-          "food": 9,
+          "drinks": 35,
+          "flights": 82,
+          "food": 14,
           "health_potions": 9,
-          "hearths": 39,
-          "killing_blows": 1403,
-          "mana_potions": 9,
-          "mobs": 2299,
-          "quests": 204
+          "hearths": 52,
+          "killing_blows": 1664,
+          "mana_potions": 14,
+          "mobs": 2825,
+          "quests": 244
         },
-        "xp": 2848
+        "xp": 49131
       },
       "us:dezriloc-magenar": {
-        "achievements": 2,
+        "achievements": 4,
         "clears": {
-          "Blackfathom Deeps": 1,
+          "Blackfathom Deeps": 2,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 1,
           "The Deadmines": 1,
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 29,
+        "level": 30,
         "professions": {
           "Cooking": 1,
-          "Engineering": 126,
-          "Mining": 124
+          "Engineering": 151,
+          "Mining": 128
         },
         "rep": {
           "Argent Dawn": 550,
           "Booty Bay": 2297,
-          "Darkspear Trolls": 10326,
+          "Darkspear Trolls": 10507,
           "Durotar Supply and Logistics": 2000,
-          "Earthen Ring": 400,
+          "Earthen Ring": 550,
           "Everlook": 2297,
           "Gadgetzan": 2297,
-          "Orgrimmar": 10463,
+          "Orgrimmar": 10551,
           "Powderfuse": 2297,
           "Ratchet": 4095,
-          "Thunder Bluff": 6676,
-          "Undercity": 4462,
+          "The Defilers": 300,
+          "Thunder Bluff": 6820,
+          "Undercity": 4531,
           "Warsong Outriders": 460
         },
         "stats": {
-          "critters": 40,
-          "deaths": 43,
-          "drinks": 141,
-          "flights": 62,
+          "critters": 51,
+          "deaths": 60,
+          "drinks": 170,
+          "flights": 73,
           "food": 11,
           "health_potions": 17,
-          "hearths": 17,
-          "honorable_kills": 163,
-          "killing_blows": 1352,
-          "mana_potions": 4,
-          "mobs": 2427,
-          "quests": 202
+          "hearths": 19,
+          "honorable_kills": 237,
+          "killing_blows": 1518,
+          "mana_potions": 5,
+          "mobs": 2759,
+          "quests": 214
         },
-        "xp": 1449
+        "xp": 30012
       },
       "us:dio-nysus": {
-        "achievements": 0,
+        "achievements": 1,
         "clears": {
           "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
@@ -3509,126 +3609,128 @@
           "Wailing Caverns": 1
         },
         "epics": [],
-        "level": 29,
+        "level": 31,
         "professions": {
-          "Alchemy": 130,
-          "Cooking": 140,
-          "First Aid": 90,
-          "Fishing": 101,
-          "Herbalism": 130
+          "Alchemy": 141,
+          "Cooking": 166,
+          "First Aid": 91,
+          "Fishing": 156,
+          "Herbalism": 152
         },
         "rep": {
           "Argent Dawn": 400,
-          "Booty Bay": 897,
+          "Booty Bay": 947,
           "Cenarion Circle": 2960,
-          "Darkspear Trolls": 6022,
+          "Darkmoon Faire": 0,
+          "Darkspear Trolls": 6422,
           "Durotar Supply and Logistics": 2000,
-          "Earthen Ring": 550,
-          "Everlook": 897,
-          "Gadgetzan": 897,
-          "Orgrimmar": 7991,
-          "Powderfuse": 897,
-          "Ratchet": 1295,
-          "Thunder Bluff": 11352,
-          "Undercity": 4178
+          "Earthen Ring": 1000,
+          "Everlook": 947,
+          "Gadgetzan": 947,
+          "Orgrimmar": 8447,
+          "Powderfuse": 947,
+          "Ratchet": 1395,
+          "Thunder Bluff": 12371,
+          "Undercity": 4578
         },
         "stats": {
-          "critters": 43,
-          "deaths": 54,
+          "critters": 53,
+          "deaths": 61,
           "drinks": 12,
-          "flights": 11,
-          "food": 34,
-          "health_potions": 33,
-          "hearths": 23,
-          "killing_blows": 1290,
+          "flights": 17,
+          "food": 46,
+          "health_potions": 35,
+          "hearths": 29,
+          "killing_blows": 1456,
           "mana_potions": 2,
-          "mobs": 2466,
-          "quests": 198
+          "mobs": 2793,
+          "quests": 224
         },
-        "xp": 3874
+        "xp": 9452
       },
       "us:falas-glenranger": {
         "achievements": 0,
         "clears": {},
         "epics": [],
-        "level": 17,
+        "level": 18,
         "professions": {
           "Cooking": 1,
           "First Aid": 20,
           "Fishing": 20,
-          "Herbalism": 85,
-          "Mining": 63
+          "Herbalism": 99,
+          "Mining": 65
         },
         "rep": {
           "Cenarion Circle": 2285,
-          "Darkspear Trolls": 2627,
+          "Darkspear Trolls": 2863,
           "Durotar Supply and Logistics": 2000,
           "Earthen Ring": 700,
           "Nightclaw Druids": 5300,
-          "Orgrimmar": 2965,
-          "Thunder Bluff": 3922,
-          "Undercity": 1277,
+          "Orgrimmar": 3201,
+          "Thunder Bluff": 4158,
+          "Undercity": 2222,
           "Windshapers": 6010
         },
         "stats": {
           "critters": 1,
           "deaths": 3,
           "drinks": 4,
-          "flights": 3,
-          "hearths": 11,
-          "killing_blows": 382,
-          "mobs": 626,
-          "quests": 128
+          "flights": 5,
+          "hearths": 13,
+          "killing_blows": 464,
+          "mobs": 733,
+          "quests": 142
         },
-        "xp": 1837
+        "xp": 572
       },
       "us:gelato-delicioso": {
-        "achievements": 2,
+        "achievements": 5,
         "clears": {
           "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 2,
+          "The Deadmines": 1,
           "Wailing Caverns": 3
         },
         "epics": [],
-        "level": 31,
+        "level": 33,
         "professions": {
-          "Cooking": 153,
-          "First Aid": 180,
+          "Cooking": 181,
+          "First Aid": 186,
           "Fishing": 82,
-          "Leatherworking": 153,
-          "Skinning": 206
+          "Leatherworking": 155,
+          "Skinning": 225
         },
         "rep": {
           "Argent Dawn": 400,
           "Booty Bay": 1887,
-          "Darkspear Trolls": 5285,
-          "Durotar Supply and Logistics": 2000,
+          "Darkspear Trolls": 5703,
+          "Durotar Supply and Logistics": 2075,
           "Earthen Ring": 1250,
           "Everlook": 1887,
           "Gadgetzan": 1887,
           "Nightclaw Druids": 5100,
-          "Orgrimmar": 6522,
+          "Orgrimmar": 7222,
           "Powderfuse": 1887,
           "Ratchet": 3274,
-          "Thunder Bluff": 7846,
-          "Undercity": 4578,
+          "Thunder Bluff": 8865,
+          "Undercity": 5522,
           "Windshapers": 6260
         },
         "stats": {
-          "critters": 69,
-          "deaths": 19,
-          "drinks": 97,
-          "flights": 63,
-          "food": 45,
+          "critters": 73,
+          "deaths": 23,
+          "drinks": 111,
+          "flights": 75,
+          "food": 51,
           "health_potions": 15,
-          "hearths": 18,
-          "killing_blows": 2148,
-          "mana_potions": 11,
-          "mobs": 3890,
-          "quests": 259
+          "hearths": 23,
+          "killing_blows": 2450,
+          "mana_potions": 12,
+          "mobs": 4390,
+          "quests": 295
         },
-        "xp": 20521
+        "xp": 52973
       },
       "us:guy-noir": {
         "achievements": 0,
@@ -3638,45 +3740,46 @@
         "professions": {
           "Cooking": 30,
           "First Aid": 70,
-          "Herbalism": 56,
-          "Skinning": 82
+          "Fishing": 1,
+          "Herbalism": 62,
+          "Skinning": 85
         },
         "rep": {
           "Argent Dawn": 650,
-          "Darkspear Trolls": 2167,
-          "Orgrimmar": 2167,
-          "Thunder Bluff": 667,
-          "Undercity": 8655
+          "Darkspear Trolls": 2180,
+          "Orgrimmar": 2180,
+          "Thunder Bluff": 680,
+          "Undercity": 9005
         },
         "stats": {
           "deaths": 3,
           "flights": 2,
           "food": 8,
           "health_potions": 4,
-          "killing_blows": 481,
-          "mobs": 495,
-          "quests": 72
+          "killing_blows": 509,
+          "mobs": 523,
+          "quests": 77
         },
-        "xp": 1547
+        "xp": 6453
       },
       "us:hodorhodor-hodor": {
         "achievements": 0,
         "clears": {},
         "epics": [],
-        "level": 14,
+        "level": 15,
         "professions": {
           "Alchemy": 92,
           "Cooking": 68,
           "First Aid": 58,
           "Fishing": 9,
-          "Herbalism": 77
+          "Herbalism": 79
         },
         "rep": {
-          "Cenarion Circle": 2210,
-          "Darkspear Trolls": 3242,
-          "Orgrimmar": 3242,
-          "Thunder Bluff": 8488,
-          "Undercity": 773
+          "Cenarion Circle": 2285,
+          "Darkspear Trolls": 3292,
+          "Orgrimmar": 3442,
+          "Thunder Bluff": 8538,
+          "Undercity": 823
         },
         "stats": {
           "deaths": 4,
@@ -3685,11 +3788,11 @@
           "food": 9,
           "health_potions": 3,
           "hearths": 1,
-          "killing_blows": 451,
-          "mobs": 505,
-          "quests": 71
+          "killing_blows": 458,
+          "mobs": 512,
+          "quests": 74
         },
-        "xp": 10154
+        "xp": 1420
       },
       "us:meiji-restore": {
         "achievements": 1,
@@ -3703,7 +3806,7 @@
         "level": 28,
         "professions": {
           "Cooking": 1,
-          "Leatherworking": 99,
+          "Leatherworking": 100,
           "Skinning": 150
         },
         "rep": {
@@ -3723,147 +3826,154 @@
           "Windshapers": 6010
         },
         "stats": {
-          "critters": 44,
-          "deaths": 46,
-          "drinks": 29,
-          "flights": 25,
+          "critters": 46,
+          "deaths": 47,
+          "drinks": 30,
+          "flights": 27,
           "food": 18,
           "health_potions": 10,
           "hearths": 8,
-          "killing_blows": 1422,
+          "killing_blows": 1449,
           "mana_potions": 7,
-          "mobs": 2576,
-          "quests": 201
+          "mobs": 2692,
+          "quests": 203
         },
-        "xp": 219
+        "xp": 22745
       },
       "us:nona-velsargres": {
         "achievements": 0,
-        "clears": {},
+        "clears": {
+          "Ruins of Lordaeron": 1
+        },
         "epics": [],
-        "level": 20,
+        "level": 24,
         "professions": {
-          "Alchemy": 74,
-          "Herbalism": 91
+          "Alchemy": 91,
+          "Herbalism": 101
         },
         "rep": {
           "Argent Dawn": 650,
-          "Booty Bay": 612,
-          "Darkspear Trolls": 3266,
-          "Everlook": 612,
-          "Gadgetzan": 612,
-          "Orgrimmar": 3566,
-          "Powderfuse": 612,
-          "Ratchet": 725,
-          "Thunder Bluff": 2160,
-          "Undercity": 12481
+          "Booty Bay": 637,
+          "Darkspear Trolls": 3478,
+          "Everlook": 637,
+          "Gadgetzan": 637,
+          "Orgrimmar": 3891,
+          "Powderfuse": 637,
+          "Ratchet": 775,
+          "Thunder Bluff": 2372,
+          "Undercity": 13668
         },
         "stats": {
-          "critters": 5,
-          "deaths": 25,
+          "critters": 6,
+          "deaths": 28,
           "drinks": 15,
-          "flights": 15,
-          "food": 16,
-          "health_potions": 10,
-          "hearths": 10,
-          "killing_blows": 794,
-          "mana_potions": 6,
-          "mobs": 1087,
-          "quests": 131
+          "flights": 23,
+          "food": 20,
+          "health_potions": 13,
+          "hearths": 12,
+          "killing_blows": 1073,
+          "mana_potions": 10,
+          "mobs": 1496,
+          "quests": 160
         },
-        "xp": 12614
+        "xp": 105
       },
       "us:pocus-below": {
-        "achievements": 0,
-        "clears": {},
+        "achievements": 2,
+        "clears": {
+          "Ruins of Lordaeron": 1
+        },
         "epics": [],
-        "level": 20,
+        "level": 25,
         "professions": {
-          "Blacksmithing": 92,
+          "Blacksmithing": 95,
           "Cooking": 1,
-          "First Aid": 99,
-          "Mining": 113
+          "First Aid": 107,
+          "Mining": 133
         },
         "rep": {
-          "Booty Bay": 1012,
-          "Darkspear Trolls": 8381,
+          "Booty Bay": 1387,
+          "Darkspear Trolls": 9143,
           "Durotar Supply and Logistics": 2000,
-          "Everlook": 1012,
-          "Gadgetzan": 1012,
-          "Orgrimmar": 11168,
-          "Powderfuse": 1012,
-          "Ratchet": 1925,
-          "Thunder Bluff": 4826,
-          "Undercity": 2292
+          "Everlook": 1387,
+          "Gadgetzan": 1387,
+          "Orgrimmar": 12400,
+          "Powderfuse": 1387,
+          "Ratchet": 2675,
+          "Thunder Bluff": 6507,
+          "Undercity": 3355
         },
         "stats": {
           "critters": 1,
-          "deaths": 11,
-          "flights": 11,
+          "deaths": 13,
+          "flights": 16,
           "food": 1,
-          "health_potions": 3,
-          "hearths": 6,
-          "killing_blows": 710,
-          "mobs": 956,
-          "quests": 119
+          "health_potions": 6,
+          "hearths": 9,
+          "killing_blows": 1014,
+          "mobs": 1378,
+          "quests": 161
         },
-        "xp": 2693
+        "xp": 1151
       },
       "us:shae-theslay": {
-        "achievements": 0,
+        "achievements": 2,
         "clears": {
+          "Blackfathom Deeps": 1,
           "Ruins of Lordaeron": 1,
           "Shadowfang Keep": 1,
           "The Deadmines": 1
         },
         "epics": [],
-        "level": 24,
+        "level": 27,
         "professions": {
-          "Alchemy": 118,
+          "Alchemy": 157,
           "Cooking": 25,
           "First Aid": 102,
           "Fishing": 33,
-          "Herbalism": 147
+          "Herbalism": 150
         },
         "rep": {
-          "Booty Bay": 1027,
-          "Darkspear Trolls": 2955,
-          "Earthen Ring": 700,
-          "Everlook": 1027,
-          "Gadgetzan": 1027,
+          "Argent Dawn": 400,
+          "Booty Bay": 1077,
+          "Darkspear Trolls": 3807,
+          "Durotar Supply and Logistics": 2000,
+          "Earthen Ring": 1250,
+          "Everlook": 1077,
+          "Gadgetzan": 1077,
           "Nightclaw Druids": 5100,
-          "Orgrimmar": 3573,
-          "Powderfuse": 1027,
-          "Ratchet": 1555,
-          "Thunder Bluff": 4505,
-          "Undercity": 2826,
+          "Orgrimmar": 4088,
+          "Powderfuse": 1077,
+          "Ratchet": 1655,
+          "Thunder Bluff": 5077,
+          "Undercity": 3116,
           "Windshapers": 6260
         },
         "stats": {
-          "critters": 29,
-          "deaths": 16,
-          "drinks": 45,
-          "flights": 42,
-          "food": 10,
-          "health_potions": 14,
-          "hearths": 18,
-          "killing_blows": 862,
-          "mana_potions": 15,
-          "mobs": 1753,
-          "quests": 173
+          "critters": 31,
+          "deaths": 17,
+          "drinks": 72,
+          "flights": 52,
+          "food": 11,
+          "health_potions": 18,
+          "hearths": 19,
+          "killing_blows": 957,
+          "mana_potions": 22,
+          "mobs": 2176,
+          "quests": 196
         },
-        "xp": 6623
+        "xp": 20971
       }
     },
     "last_awards": [
+      "honorable_kills",
+      "flights",
+      "hearths",
       "snacks",
-      "killing_blows",
       "potions",
-      "rep",
-      "critters",
-      "crafter"
+      "rep"
     ],
-    "last_recap": "2026-11-30T12:12:25.396578+00:00",
-    "recaps_posted": 4
+    "last_recap": "2026-12-07T07:55:24.518550+00:00",
+    "recaps_posted": 5
   }
 }
