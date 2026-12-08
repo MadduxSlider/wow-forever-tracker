@@ -1572,6 +1572,7 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
       "boss_kills": {
@@ -1604,7 +1605,8 @@
       "class": "Druid",
       "dungeons": {},
       "earned_achievements": [
-        "Novice Spelunker"
+        "Novice Spelunker",
+        "Explore Thousand Needles"
       ],
       "gear": {
         "15444": {
@@ -1648,14 +1650,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796691217000,
-      "level": 31,
+      "last_login": 1796758213000,
+      "level": 32,
       "professions": {
         "Alchemy": 147,
         "Cooking": 197,
         "First Aid": 101,
         "Fishing": 161,
-        "Herbalism": 155
+        "Herbalism": 160
       },
       "race": "Tauren",
       "raids": {},
@@ -1675,9 +1677,14 @@
           "raw": 2960,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 50,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6510,
+          "raw": 7103,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -1701,9 +1708,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8647,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9428,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -1717,30 +1724,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12608,
+          "raw": 13633,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4816,
+          "raw": 6572,
           "tier": 4
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 53,
-        "deaths": 64,
+        "deaths": 70,
         "drinks": 12,
-        "flights": 22,
-        "food": 48,
-        "health_potions": 36,
-        "hearths": 32,
-        "killing_blows": 1481,
-        "mana_potions": 2,
-        "mobs": 2819,
-        "quests": 230
+        "flights": 26,
+        "food": 55,
+        "health_potions": 41,
+        "hearths": 35,
+        "killing_blows": 1780,
+        "mana_potions": 7,
+        "mobs": 3197,
+        "quests": 255
       },
-      "xp": 27984
+      "xp": 51182
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -2088,7 +2095,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796705576000,
+      "last_login": 1796746979000,
       "level": 18,
       "professions": {
         "Cooking": 71,
@@ -2112,7 +2119,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2555,
+          "raw": 2578,
           "tier": 3
         },
         "Everlook": {
@@ -2127,7 +2134,7 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2592,
+          "raw": 2616,
           "tier": 3
         },
         "Powderfuse": {
@@ -2142,12 +2149,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1055,
+          "raw": 1078,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10417,
+          "raw": 10512,
           "tier": 5
         }
       },
@@ -2159,11 +2166,11 @@
         "food": 20,
         "health_potions": 8,
         "hearths": 1,
-        "killing_blows": 771,
-        "mobs": 811,
-        "quests": 114
+        "killing_blows": 776,
+        "mobs": 816,
+        "quests": 117
       },
-      "xp": 6424
+      "xp": 7630
     },
     "us:hefe-weizenson": {
       "achievements": {
@@ -3174,6 +3181,7 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
       "mounts": {
