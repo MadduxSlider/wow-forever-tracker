@@ -3,8 +3,14 @@
     "us:akuma-bloodgorged": {
       "achievements": {
         "61502": "Novice Druid",
+        "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "761": "Explore Arathi Highlands",
+        "772": "Explore Hillsbrad Foothills",
+        "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
       "boss_kills": {
@@ -16,6 +22,9 @@
       },
       "class": "Warlock",
       "dungeons": {},
+      "earned_achievements": [
+        "Expert Alchemist"
+      ],
       "gear": {
         "14148": {
           "name": "Crystalline Cuffs",
@@ -30,13 +39,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796170927000,
+      "last_login": 1796837724000,
       "level": 17,
       "professions": {
         "Cooking": 1,
-        "Enchanting": 53,
+        "Enchanting": 56,
         "First Aid": 51,
-        "Tailoring": 102
+        "Tailoring": 118
       },
       "race": "Orc",
       "raids": {},
@@ -48,7 +57,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7805,
+          "raw": 7876,
           "tier": 4
         },
         "Everlook": {
@@ -63,7 +72,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9636,
+          "raw": 9707,
           "tier": 5
         },
         "Powderfuse": {
@@ -78,12 +87,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3806,
+          "raw": 4091,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1287,
+          "raw": 1358,
           "tier": 3
         }
       },
@@ -97,9 +106,9 @@
         "hearths": 5,
         "killing_blows": 431,
         "mobs": 578,
-        "quests": 91
+        "quests": 95
       },
-      "xp": 498
+      "xp": 6008
     },
     "us:arnim-rath": {
       "achievements": {
@@ -584,6 +593,7 @@
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
@@ -655,7 +665,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796506234000,
+      "last_login": 1796826341000,
       "level": 25,
       "professions": {
         "Cooking": 1,
@@ -732,6 +742,7 @@
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
@@ -760,7 +771,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796592376000,
+      "last_login": 1796826571000,
       "level": 20,
       "professions": {
         "Alchemy": 150,
@@ -958,7 +969,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796785054000,
+      "last_login": 1796827587000,
       "level": 34,
       "professions": {
         "Cooking": 130,
@@ -1036,7 +1047,7 @@
         "critters": 45,
         "deaths": 20,
         "drinks": 499,
-        "flights": 36,
+        "flights": 38,
         "food": 83,
         "health_potions": 13,
         "hearths": 23,
@@ -1049,15 +1060,21 @@
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
         "61502": "Novice Druid",
+        "62012": "Journeyman Alchemist",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "761": "Explore Arathi Highlands",
+        "772": "Explore Hillsbrad Foothills",
+        "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
       "boss_kills": {},
       "class": "Warrior",
       "dungeons": {},
       "earned_achievements": [
-        "Novice Druid"
+        "Novice Druid",
+        "Explore Arathi Highlands"
       ],
       "gear": {
         "250620": {
@@ -1069,7 +1086,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1795990068000,
+      "last_login": 1796794746000,
       "level": 16,
       "professions": {
         "Blacksmithing": 71,
@@ -1624,9 +1641,11 @@
       "achievements": {
         "61502": "Novice Druid",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "761": "Explore Arathi Highlands",
         "772": "Explore Hillsbrad Foothills",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
@@ -1656,6 +1675,16 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Druid",
@@ -1687,12 +1716,20 @@
           "name": "Heavehammer",
           "quality": "RARE"
         },
+        "273041": {
+          "name": "Slitherwrap Girdle",
+          "quality": "RARE"
+        },
         "273084": {
           "name": "Cloak of Hermitic Bliss",
           "quality": "RARE"
         },
         "273456": {
           "name": "Cell Keeper's Claws",
+          "quality": "RARE"
+        },
+        "279844": {
+          "name": "Striking Staff",
           "quality": "RARE"
         },
         "3230": {
@@ -1708,14 +1745,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796775410000,
-      "level": 33,
+      "last_login": 1796837778000,
+      "level": 34,
       "professions": {
-        "Alchemy": 159,
-        "Cooking": 201,
-        "First Aid": 102,
-        "Fishing": 171,
-        "Herbalism": 179
+        "Alchemy": 225,
+        "Cooking": 213,
+        "First Aid": 105,
+        "Fishing": 174,
+        "Herbalism": 213
       },
       "race": "Tauren",
       "raids": {},
@@ -1742,7 +1779,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7335,
+          "raw": 7403,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -1767,7 +1804,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9716,
+          "raw": 9785,
           "tier": 5
         },
         "Powderfuse": {
@@ -1782,30 +1819,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14146,
+          "raw": 14421,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7160,
+          "raw": 7228,
           "tier": 4
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 53,
-        "deaths": 70,
-        "drinks": 12,
-        "flights": 32,
-        "food": 58,
-        "health_potions": 41,
-        "hearths": 37,
-        "killing_blows": 1816,
-        "mana_potions": 7,
-        "mobs": 3238,
-        "quests": 274
+        "deaths": 72,
+        "drinks": 13,
+        "flights": 37,
+        "food": 59,
+        "health_potions": 42,
+        "hearths": 40,
+        "killing_blows": 1893,
+        "mana_potions": 8,
+        "mobs": 3478,
+        "quests": 281
       },
-      "xp": 31543
+      "xp": 19265
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -1833,27 +1870,32 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796690332000,
-      "level": 18,
+      "last_login": 1796831777000,
+      "level": 19,
       "professions": {
         "Cooking": 1,
         "First Aid": 20,
         "Fishing": 20,
-        "Herbalism": 100,
+        "Herbalism": 106,
         "Mining": 66
       },
       "race": "Windshaper Skyborne",
       "raids": {},
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 515,
+          "tier": 3
+        },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2285,
+          "raw": 2360,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2888,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3120,
+          "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -1865,6 +1907,16 @@
           "raw": 700,
           "tier": 3
         },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 515,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 515,
+          "tier": 3
+        },
         "Nightclaw Druids": {
           "name": "Friendly",
           "raw": 5300,
@@ -1872,18 +1924,28 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3226,
+          "raw": 3457,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 515,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 530,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4183,
+          "raw": 4415,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2322,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3347,
+          "tier": 4
         },
         "Windshapers": {
           "name": "Friendly",
@@ -1894,15 +1956,16 @@
       "spec": "Restoration",
       "stats": {
         "critters": 1,
-        "deaths": 7,
+        "deaths": 8,
         "drinks": 4,
-        "flights": 5,
-        "hearths": 15,
-        "killing_blows": 515,
-        "mobs": 809,
-        "quests": 144
+        "flights": 9,
+        "health_potions": 3,
+        "hearths": 17,
+        "killing_blows": 571,
+        "mobs": 915,
+        "quests": 160
       },
-      "xp": 9873
+      "xp": 14403
     },
     "us:gelato-delicioso": {
       "achievements": {
@@ -2054,7 +2117,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796786769000,
+      "last_login": 1796833145000,
       "level": 34,
       "professions": {
         "Cooking": 189,
@@ -2402,10 +2465,10 @@
       "class": "Druid",
       "dungeons": {},
       "gear": {},
-      "last_login": 1796606644000,
+      "last_login": 1796832716000,
       "level": 15,
       "professions": {
-        "Alchemy": 92,
+        "Alchemy": 103,
         "Cooking": 68,
         "First Aid": 58,
         "Fishing": 9,
@@ -2444,7 +2507,7 @@
       "stats": {
         "deaths": 4,
         "drinks": 9,
-        "flights": 4,
+        "flights": 5,
         "food": 9,
         "health_potions": 3,
         "hearths": 1,
@@ -2759,6 +2822,7 @@
         "61994": "Novice Mage",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
@@ -2813,10 +2877,10 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796698651000,
+      "last_login": 1796826243000,
       "level": 25,
       "professions": {
-        "Blacksmithing": 121,
+        "Blacksmithing": 150,
         "Cooking": 1,
         "First Aid": 125,
         "Mining": 148
@@ -3257,9 +3321,11 @@
       "achievements": {
         "61502": "Novice Druid",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "761": "Explore Arathi Highlands",
         "772": "Explore Hillsbrad Foothills",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
