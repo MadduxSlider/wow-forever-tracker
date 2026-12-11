@@ -14,10 +14,10 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
+        "63571": {
+          "boss": "Rath'mael",
           "count": 1,
-          "instance": "Ragefire Chasm"
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Warlock",
@@ -34,86 +34,93 @@
           "name": "Staff of Orgrimmar",
           "quality": "RARE"
         },
+        "251534": {
+          "name": "Gnarled Necromancer's Staff",
+          "quality": "RARE"
+        },
+        "253885": {
+          "name": "Novice Arcanist's Sash",
+          "quality": "RARE"
+        },
         "253887": {
           "name": "Novice Ardent's Sash",
           "quality": "RARE"
+        },
+        "4320": {
+          "name": "Spidersilk Boots",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796867601000,
-      "level": 19,
+      "last_login": 1796946532000,
+      "level": 21,
       "professions": {
         "Cooking": 1,
-        "Enchanting": 57,
+        "Enchanting": 144,
         "First Aid": 51,
-        "Tailoring": 119
+        "Tailoring": 130
       },
       "race": "Orc",
       "raids": {},
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 600,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8418,
+          "raw": 8511,
           "tier": 4
-        },
-        "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 600,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 600,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10850,
+          "raw": 11205,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 600,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 950,
+          "raw": 1100,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4633,
+          "raw": 4741,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2928,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3321,
+          "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "deaths": 15,
-        "drinks": 1,
-        "flights": 10,
-        "food": 14,
-        "health_potions": 8,
-        "hearths": 7,
-        "killing_blows": 518,
-        "mobs": 676,
-        "quests": 125
+        "deaths": 20,
+        "drinks": 2,
+        "flights": 19,
+        "food": 18,
+        "health_potions": 11,
+        "hearths": 9,
+        "killing_blows": 599,
+        "mobs": 875,
+        "quests": 152
       },
-      "xp": 12548
+      "xp": 22010
     },
     "us:arnim-rath": {
       "achievements": {
@@ -297,11 +304,6 @@
           "count": 3,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -413,6 +415,10 @@
           "name": "Silverlaine's Family Seal",
           "quality": "RARE"
         },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6642": {
           "name": "Phantom Armor",
           "quality": "RARE"
@@ -422,14 +428,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796871584000,
+      "last_login": 1796946777000,
       "level": 33,
       "professions": {
         "Blacksmithing": 152,
         "Cooking": 169,
-        "First Aid": 169,
+        "First Aid": 178,
         "Fishing": 150,
-        "Mining": 181
+        "Mining": 182
       },
       "race": "Undead",
       "raids": {},
@@ -446,7 +452,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7251,
+          "raw": 7363,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -471,7 +477,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10577,
+          "raw": 10690,
           "tier": 5
         },
         "Powderfuse": {
@@ -486,12 +492,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7537,
+          "raw": 7650,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18847,
+          "raw": 19297,
           "tier": 5
         }
       },
@@ -500,16 +506,16 @@
         "critters": 61,
         "deaths": 6,
         "drinks": 67,
-        "flights": 120,
+        "flights": 126,
         "food": 50,
         "health_potions": 24,
-        "hearths": 56,
-        "killing_blows": 3453,
+        "hearths": 57,
+        "killing_blows": 3516,
         "mana_potions": 3,
-        "mobs": 4991,
-        "quests": 350
+        "mobs": 5053,
+        "quests": 353
       },
-      "xp": 1008
+      "xp": 19645
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -755,10 +761,10 @@
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
+        "63571": {
+          "boss": "Rath'mael",
           "count": 1,
-          "instance": "Ragefire Chasm"
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Rogue",
@@ -776,8 +782,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796826571000,
-      "level": 20,
+      "last_login": 1796949870000,
+      "level": 22,
       "professions": {
         "Alchemy": 150,
         "Cooking": 1,
@@ -839,7 +845,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10937,
+          "raw": 11387,
           "tier": 5
         }
       },
@@ -850,11 +856,11 @@
         "food": 3,
         "health_potions": 4,
         "hearths": 7,
-        "killing_blows": 737,
-        "mobs": 882,
-        "quests": 130
+        "killing_blows": 778,
+        "mobs": 1026,
+        "quests": 141
       },
-      "xp": 6933
+      "xp": 7671
     },
     "us:cora-avatar": {
       "achievements": {
@@ -874,11 +880,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -974,13 +975,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796827587000,
+      "last_login": 1796934795000,
       "level": 34,
       "professions": {
-        "Cooking": 130,
+        "Cooking": 180,
         "Enchanting": 150,
         "First Aid": 98,
-        "Fishing": 150,
+        "Fishing": 200,
         "Tailoring": 125
       },
       "race": "Troll",
@@ -998,7 +999,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11531,
+          "raw": 11537,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1023,7 +1024,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13000,
+          "raw": 13025,
           "tier": 5
         },
         "Powderfuse": {
@@ -1038,12 +1039,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8758,
+          "raw": 8765,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6392,
+          "raw": 6398,
           "tier": 4
         }
       },
@@ -1052,15 +1053,15 @@
         "critters": 45,
         "deaths": 20,
         "drinks": 499,
-        "flights": 38,
+        "flights": 40,
         "food": 83,
         "health_potions": 13,
         "hearths": 23,
         "killing_blows": 1628,
         "mobs": 3393,
-        "quests": 231
+        "quests": 232
       },
-      "xp": 7740
+      "xp": 8415
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1092,14 +1093,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796881729000,
+      "last_login": 1796930221000,
       "level": 17,
       "professions": {
-        "Blacksmithing": 92,
+        "Blacksmithing": 113,
         "Cooking": 49,
         "First Aid": 32,
         "Fishing": 52,
-        "Mining": 103
+        "Mining": 115
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -1168,16 +1169,16 @@
       "spec": "Protection",
       "stats": {
         "critters": 3,
-        "deaths": 11,
-        "flights": 3,
-        "food": 14,
+        "deaths": 12,
+        "flights": 4,
+        "food": 16,
         "health_potions": 4,
-        "hearths": 8,
-        "killing_blows": 624,
-        "mobs": 663,
+        "hearths": 12,
+        "killing_blows": 630,
+        "mobs": 669,
         "quests": 128
       },
-      "xp": 2305
+      "xp": 3305
     },
     "us:dahkniss-pally": {
       "achievements": {
@@ -1486,6 +1487,7 @@
     "us:dezriloc-magenar": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62009": "Novice Warlock",
         "62021": "Journeyman Engineer",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
@@ -1496,11 +1498,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -1565,12 +1562,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796869584000,
-      "level": 31,
+      "last_login": 1796951152000,
+      "level": 32,
       "professions": {
         "Cooking": 1,
         "Engineering": 152,
-        "Mining": 133
+        "Mining": 140
       },
       "race": "Troll",
       "raids": {},
@@ -1582,17 +1579,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6750,
+          "raw": -7250,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2347,
+          "raw": 2447,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10745,
+          "raw": 10920,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1607,27 +1604,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2322,
+          "raw": 2372,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2322,
+          "raw": 2372,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10788,
+          "raw": 10926,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2322,
+          "raw": 2372,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4120,
+          "raw": 4170,
           "tier": 4
         },
         "The Defilers": {
@@ -1637,41 +1634,36 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7320,
+          "raw": 7607,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4693,
+          "raw": 4793,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 460,
           "tier": 3
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 51,
-        "deaths": 60,
-        "drinks": 172,
-        "flights": 76,
-        "food": 11,
-        "health_potions": 17,
+        "deaths": 62,
+        "drinks": 177,
+        "flights": 84,
+        "food": 12,
+        "health_potions": 20,
         "hearths": 20,
         "honorable_kills": 237,
-        "killing_blows": 1573,
+        "killing_blows": 1668,
         "mana_potions": 5,
-        "mobs": 2811,
-        "quests": 222
+        "mobs": 2932,
+        "quests": 237
       },
-      "xp": 8525
+      "xp": 12044
     },
     "us:dio-nysus": {
       "achievements": {
@@ -1691,11 +1683,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -1781,14 +1768,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796837778000,
+      "last_login": 1796950954000,
       "level": 34,
       "professions": {
         "Alchemy": 225,
         "Cooking": 213,
         "First Aid": 105,
         "Fishing": 174,
-        "Herbalism": 213
+        "Herbalism": 218
       },
       "race": "Tauren",
       "raids": {},
@@ -1867,18 +1854,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 53,
-        "deaths": 72,
+        "deaths": 73,
         "drinks": 13,
-        "flights": 37,
+        "flights": 38,
         "food": 59,
         "health_potions": 42,
         "hearths": 40,
-        "killing_blows": 1893,
+        "killing_blows": 1895,
         "mana_potions": 8,
-        "mobs": 3478,
+        "mobs": 3480,
         "quests": 281
       },
-      "xp": 19265
+      "xp": 21396
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -1888,10 +1875,10 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
+        "63571": {
+          "boss": "Rath'mael",
           "count": 1,
-          "instance": "Ragefire Chasm"
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Druid",
@@ -1906,8 +1893,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796866862000,
-      "level": 19,
+      "last_login": 1796944777000,
+      "level": 21,
       "professions": {
         "Cooking": 10,
         "First Aid": 20,
@@ -1980,7 +1967,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3347,
+          "raw": 3797,
           "tier": 4
         },
         "Windshapers": {
@@ -1989,20 +1976,20 @@
           "tier": 4
         }
       },
-      "spec": "Restoration",
+      "spec": "Balance",
       "stats": {
         "critters": 1,
         "deaths": 8,
         "drinks": 4,
         "flights": 9,
-        "food": 1,
-        "health_potions": 3,
-        "hearths": 17,
-        "killing_blows": 571,
-        "mobs": 915,
-        "quests": 160
+        "food": 2,
+        "health_potions": 4,
+        "hearths": 18,
+        "killing_blows": 612,
+        "mobs": 1059,
+        "quests": 170
       },
-      "xp": 14403
+      "xp": 13803
     },
     "us:gelato-delicioso": {
       "achievements": {
@@ -2018,11 +2005,6 @@
           "boss": "Archmage Arugal",
           "count": 2,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -2170,7 +2152,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796843568000,
+      "last_login": 1796951160000,
       "level": 34,
       "professions": {
         "Cooking": 189,
@@ -2265,9 +2247,9 @@
         "killing_blows": 2511,
         "mana_potions": 14,
         "mobs": 4785,
-        "quests": 301
+        "quests": 302
       },
-      "xp": 53852
+      "xp": 57297
     },
     "us:guy-noir": {
       "achievements": {
@@ -2753,15 +2735,17 @@
     "us:nona-velsargres": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62009": "Novice Warlock",
         "62021": "Journeyman Engineer",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
+        "6137": {
+          "boss": "Aku'mai",
           "count": 1,
-          "instance": "Ragefire Chasm"
+          "instance": "Blackfathom Deeps"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -2771,6 +2755,9 @@
       },
       "class": "Warlock",
       "dungeons": {},
+      "earned_achievements": [
+        "Novice Warlock"
+      ],
       "gear": {
         "15443": {
           "name": "Kris of Orgrimmar",
@@ -2791,12 +2778,16 @@
         "286980": {
           "name": "Rotmender's Sash",
           "quality": "RARE"
+        },
+        "6908": {
+          "name": "Ghamoo-ra's Bind",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796428429000,
-      "level": 24,
+      "last_login": 1796938201000,
+      "level": 25,
       "professions": {
-        "Alchemy": 91,
+        "Alchemy": 92,
         "Herbalism": 101
       },
       "race": "Undead",
@@ -2814,8 +2805,18 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3478,
+          "raw": 4031,
           "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -2829,7 +2830,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3891,
+          "raw": 4031,
           "tier": 4
         },
         "Powderfuse": {
@@ -2844,12 +2845,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2372,
+          "raw": 2520,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13668,
+          "raw": 13808,
           "tier": 5
         }
       },
@@ -2857,17 +2858,17 @@
       "stats": {
         "critters": 6,
         "deaths": 28,
-        "drinks": 15,
-        "flights": 23,
+        "drinks": 24,
+        "flights": 24,
         "food": 20,
         "health_potions": 13,
         "hearths": 12,
-        "killing_blows": 1073,
+        "killing_blows": 1137,
         "mana_potions": 10,
-        "mobs": 1496,
-        "quests": 160
+        "mobs": 1709,
+        "quests": 169
       },
-      "xp": 105
+      "xp": 19724
     },
     "us:pocus-below": {
       "achievements": {
@@ -3346,6 +3347,7 @@
     "don": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62009": "Novice Warlock",
         "62021": "Journeyman Engineer",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
