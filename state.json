@@ -126,6 +126,7 @@
       "achievements": {
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
+        "62031": "Novice Spelunker",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -134,11 +135,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -154,6 +150,16 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Warlock",
@@ -185,6 +191,10 @@
           "name": "Leftover Abomination Skin",
           "quality": "RARE"
         },
+        "271719": {
+          "name": "Furs of the Earthen Ring",
+          "quality": "RARE"
+        },
         "286980": {
           "name": "Rotmender's Sash",
           "quality": "RARE"
@@ -202,14 +212,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796332764000,
-      "level": 33,
+      "last_login": 1797042198000,
+      "level": 34,
       "professions": {
         "Cooking": 225,
         "Enchanting": 165,
-        "First Aid": 112,
+        "First Aid": 127,
         "Fishing": 225,
-        "Tailoring": 113
+        "Tailoring": 115
       },
       "race": "Undead",
       "raids": {},
@@ -226,7 +236,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6222,
+          "raw": 6428,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -236,7 +246,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 1000,
           "tier": 3
         },
         "Everlook": {
@@ -251,7 +261,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8161,
+          "raw": 8386,
           "tier": 4
         },
         "Powderfuse": {
@@ -266,31 +276,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5965,
+          "raw": 6321,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15681,
+          "raw": 15812,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 27,
-        "deaths": 36,
+        "deaths": 37,
         "drinks": 9,
-        "flights": 49,
-        "food": 85,
+        "flights": 60,
+        "food": 89,
         "health_potions": 1,
-        "hearths": 38,
+        "hearths": 40,
         "honorable_kills": 1,
-        "killing_blows": 2000,
+        "killing_blows": 2060,
         "mana_potions": 1,
-        "mobs": 3193,
-        "quests": 281
+        "mobs": 3420,
+        "quests": 298
       },
-      "xp": 15563
+      "xp": 8399
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -326,12 +336,12 @@
         },
         "63572": {
           "boss": "Shade of the Archmage",
-          "count": 1,
+          "count": 2,
           "instance": "City of Dalaran"
         },
         "63589": {
           "boss": "Lyn the Ignored",
-          "count": 1,
+          "count": 2,
           "instance": "City of Dalaran"
         }
       },
@@ -428,14 +438,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797006082000,
+      "last_login": 1797049121000,
       "level": 33,
       "professions": {
         "Blacksmithing": 153,
         "Cooking": 170,
         "First Aid": 180,
         "Fishing": 150,
-        "Mining": 182
+        "Mining": 194
       },
       "race": "Undead",
       "raids": {},
@@ -447,17 +457,17 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2294,
+          "raw": 2394,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7413,
+          "raw": 7563,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2175,
           "tier": 3
         },
         "Earthen Ring": {
@@ -467,55 +477,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2294,
+          "raw": 2394,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2294,
+          "raw": 2394,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10740,
+          "raw": 10833,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2294,
+          "raw": 2394,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4088,
+          "raw": 4288,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8000,
+          "raw": 8206,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19347,
+          "raw": 19422,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 64,
+        "critters": 75,
         "deaths": 6,
-        "drinks": 67,
-        "flights": 128,
-        "food": 50,
-        "health_potions": 24,
-        "hearths": 57,
-        "killing_blows": 3563,
+        "drinks": 75,
+        "flights": 134,
+        "food": 51,
+        "health_potions": 26,
+        "hearths": 60,
+        "honorable_kills": 1,
+        "killing_blows": 3832,
         "mana_potions": 3,
-        "mobs": 5096,
-        "quests": 356
+        "mobs": 5681,
+        "quests": 363
       },
-      "xp": 24401
+      "xp": 53490
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -607,6 +618,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
@@ -616,11 +628,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -676,7 +683,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796826341000,
+      "last_login": 1797042161000,
       "level": 25,
       "professions": {
         "Cooking": 1,
@@ -756,6 +763,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
@@ -782,7 +790,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796992041000,
+      "last_login": 1797042258000,
       "level": 22,
       "professions": {
         "Alchemy": 150,
@@ -871,6 +879,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
@@ -903,12 +912,12 @@
         },
         "63572": {
           "boss": "Shade of the Archmage",
-          "count": 1,
+          "count": 2,
           "instance": "City of Dalaran"
         },
         "63589": {
           "boss": "Lyn the Ignored",
-          "count": 1,
+          "count": 2,
           "instance": "City of Dalaran"
         }
       },
@@ -919,7 +928,8 @@
         "Novice Spelunker",
         "Journeyman Enchanter",
         "Journeyman Leatherworker",
-        "Journeyman Blacksmith"
+        "Journeyman Blacksmith",
+        "Journeyman Tailor"
       ],
       "gear": {
         "14148": {
@@ -975,14 +985,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797009782000,
+      "last_login": 1797042080000,
       "level": 34,
       "professions": {
         "Cooking": 180,
         "Enchanting": 150,
         "First Aid": 98,
         "Fishing": 200,
-        "Tailoring": 125
+        "Tailoring": 150
       },
       "race": "Troll",
       "raids": {},
@@ -1052,16 +1062,16 @@
       "stats": {
         "critters": 45,
         "deaths": 20,
-        "drinks": 499,
-        "flights": 40,
+        "drinks": 519,
+        "flights": 41,
         "food": 83,
         "health_potions": 13,
         "hearths": 23,
-        "killing_blows": 1628,
-        "mobs": 3393,
-        "quests": 232
+        "killing_blows": 1675,
+        "mobs": 3592,
+        "quests": 233
       },
-      "xp": 8415
+      "xp": 20339
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1205,6 +1215,7 @@
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "684": "Conqueror of the Lair",
         "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater",
@@ -1215,11 +1226,6 @@
           "boss": "Archmage Arugal",
           "count": 2,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -1266,7 +1272,8 @@
         "Novice Rogue",
         "Novice Spelunker",
         "Journeyman Alchemist",
-        "Novice Druid"
+        "Novice Druid",
+        "Conqueror of the Lair"
       ],
       "gear": {
         "12994": {
@@ -1354,7 +1361,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796785713000,
+      "last_login": 1797055667000,
       "level": 34,
       "professions": {
         "Blacksmithing": 185,
@@ -1528,6 +1535,16 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Shaman",
@@ -1572,12 +1589,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797004326000,
-      "level": 32,
+      "last_login": 1797042780000,
+      "level": 33,
       "professions": {
         "Cooking": 1,
-        "Engineering": 152,
-        "Mining": 140
+        "Engineering": 154,
+        "Mining": 143
       },
       "race": "Troll",
       "raids": {},
@@ -1597,14 +1614,9 @@
           "raw": 2447,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10957,
+          "raw": 10976,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1629,7 +1641,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10963,
+          "raw": 10982,
           "tier": 5
         },
         "Powderfuse": {
@@ -1649,12 +1661,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7645,
+          "raw": 7663,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4943,
+          "raw": 5018,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -1667,18 +1679,18 @@
       "stats": {
         "critters": 51,
         "deaths": 64,
-        "drinks": 182,
-        "flights": 85,
+        "drinks": 201,
+        "flights": 86,
         "food": 12,
         "health_potions": 20,
         "hearths": 20,
         "honorable_kills": 237,
-        "killing_blows": 1698,
+        "killing_blows": 1785,
         "mana_potions": 5,
-        "mobs": 2974,
-        "quests": 239
+        "mobs": 3191,
+        "quests": 244
       },
-      "xp": 24319
+      "xp": 3567
     },
     "us:dio-nysus": {
       "achievements": {
@@ -1886,10 +1898,16 @@
       "achievements": {
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
+        "62031": "Novice Spelunker",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
       "boss_kills": {
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -1898,6 +1916,9 @@
       },
       "class": "Druid",
       "dungeons": {},
+      "earned_achievements": [
+        "Novice Spelunker"
+      ],
       "gear": {
         "272996": {
           "name": "Trogg Scepter",
@@ -1906,15 +1927,19 @@
         "273007": {
           "name": "Chasm Walkers",
           "quality": "RARE"
+        },
+        "5199": {
+          "name": "Smelting Pants",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797005569000,
+      "last_login": 1797037065000,
       "level": 22,
       "professions": {
         "Cooking": 10,
-        "First Aid": 64,
+        "First Aid": 69,
         "Fishing": 75,
-        "Herbalism": 107,
+        "Herbalism": 109,
         "Mining": 68
       },
       "race": "Windshaper Skyborne",
@@ -1922,7 +1947,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 515,
+          "raw": 864,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -1932,7 +1957,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3172,
+          "raw": 3222,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -1947,12 +1972,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 515,
+          "raw": 864,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 515,
+          "raw": 864,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -1962,27 +1987,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3510,
+          "raw": 3560,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 515,
+          "raw": 864,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 530,
+          "raw": 1229,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4475,
+          "raw": 4525,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4000,
+          "raw": 4050,
           "tier": 4
         },
         "Windshapers": {
@@ -1993,18 +2018,18 @@
       },
       "spec": "Balance",
       "stats": {
-        "critters": 1,
+        "critters": 5,
         "deaths": 8,
         "drinks": 4,
-        "flights": 13,
-        "food": 3,
-        "health_potions": 5,
-        "hearths": 19,
-        "killing_blows": 647,
-        "mobs": 1117,
-        "quests": 182
+        "flights": 15,
+        "food": 5,
+        "health_potions": 6,
+        "hearths": 20,
+        "killing_blows": 724,
+        "mobs": 1372,
+        "quests": 187
       },
-      "xp": 6099
+      "xp": 22277
     },
     "us:gelato-delicioso": {
       "achievements": {
@@ -2167,7 +2192,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796951160000,
+      "last_login": 1797012187000,
       "level": 34,
       "professions": {
         "Cooking": 189,
@@ -2258,13 +2283,13 @@
         "flights": 83,
         "food": 52,
         "health_potions": 15,
-        "hearths": 24,
+        "hearths": 25,
         "killing_blows": 2511,
         "mana_potions": 14,
         "mobs": 4785,
-        "quests": 302
+        "quests": 304
       },
-      "xp": 57297
+      "xp": 61797
     },
     "us:guy-noir": {
       "achievements": {
@@ -2289,12 +2314,16 @@
           "name": "Razor's Edge",
           "quality": "RARE"
         },
+        "15445": {
+          "name": "Hammer of Orgrimmar",
+          "quality": "RARE"
+        },
         "273003": {
           "name": "Searing Dagger",
           "quality": "RARE"
         }
       },
-      "last_login": 1796954506000,
+      "last_login": 1797013577000,
       "level": 19,
       "professions": {
         "Cooking": 71,
@@ -2318,7 +2347,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2728,
+          "raw": 2791,
           "tier": 3
         },
         "Everlook": {
@@ -2333,7 +2362,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3066,
+          "raw": 3128,
           "tier": 4
         },
         "Powderfuse": {
@@ -2348,12 +2377,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1228,
+          "raw": 1478,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10812,
+          "raw": 10875,
           "tier": 5
         }
       },
@@ -2365,11 +2394,11 @@
         "food": 22,
         "health_potions": 11,
         "hearths": 2,
-        "killing_blows": 876,
-        "mobs": 1034,
-        "quests": 127
+        "killing_blows": 887,
+        "mobs": 1045,
+        "quests": 129
       },
-      "xp": 10529
+      "xp": 15841
     },
     "us:hefe-weizenson": {
       "achievements": {
@@ -2588,11 +2617,6 @@
           "count": 2,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -2660,8 +2684,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796606454000,
-      "level": 28,
+      "last_login": 1797050501000,
+      "level": 29,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 100,
@@ -2685,9 +2709,14 @@
           "raw": 2385,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4107,
+          "raw": 4288,
           "tier": 4
         },
         "Earthen Ring": {
@@ -2712,7 +2741,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4632,
+          "raw": 4813,
           "tier": 4
         },
         "Powderfuse": {
@@ -2727,12 +2756,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5733,
+          "raw": 5915,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4897,
+          "raw": 5622,
           "tier": 4
         },
         "Windshapers": {
@@ -2743,19 +2772,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 46,
-        "deaths": 47,
+        "critters": 58,
+        "deaths": 48,
         "drinks": 30,
-        "flights": 27,
+        "flights": 29,
         "food": 18,
-        "health_potions": 10,
-        "hearths": 8,
-        "killing_blows": 1449,
+        "health_potions": 11,
+        "hearths": 9,
+        "honorable_kills": 1,
+        "killing_blows": 1521,
         "mana_potions": 7,
-        "mobs": 2692,
-        "quests": 203
+        "mobs": 2974,
+        "quests": 213
       },
-      "xp": 22745
+      "xp": 34385
     },
     "us:nona-velsargres": {
       "achievements": {
@@ -2807,20 +2837,24 @@
         "6908": {
           "name": "Ghamoo-ra's Bind",
           "quality": "RARE"
+        },
+        "7001": {
+          "name": "Gravestone Scepter",
+          "quality": "RARE"
         }
       },
-      "last_login": 1796938201000,
-      "level": 25,
+      "last_login": 1797049114000,
+      "level": 27,
       "professions": {
-        "Alchemy": 92,
-        "Herbalism": 101
+        "Alchemy": 93,
+        "Herbalism": 112
       },
       "race": "Undead",
       "raids": {},
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 850,
           "tier": 3
         },
         "Booty Bay": {
@@ -2830,13 +2864,8 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4031,
+          "raw": 4462,
           "tier": 4
-        },
-        "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -2855,7 +2884,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4031,
+          "raw": 4537,
           "tier": 4
         },
         "Powderfuse": {
@@ -2869,31 +2898,32 @@
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2520,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3245,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13808,
+          "raw": 14840,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
-        "critters": 6,
+        "critters": 20,
         "deaths": 28,
-        "drinks": 24,
-        "flights": 24,
+        "drinks": 27,
+        "flights": 31,
         "food": 20,
         "health_potions": 13,
-        "hearths": 12,
-        "killing_blows": 1137,
-        "mana_potions": 10,
-        "mobs": 1709,
-        "quests": 169
+        "hearths": 13,
+        "honorable_kills": 1,
+        "killing_blows": 1274,
+        "mana_potions": 12,
+        "mobs": 2065,
+        "quests": 187
       },
-      "xp": 19724
+      "xp": 1829
     },
     "us:pocus-below": {
       "achievements": {
@@ -2904,6 +2934,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
@@ -2951,7 +2982,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797009870000,
+      "last_login": 1797042125000,
       "level": 25,
       "professions": {
         "Blacksmithing": 150,
@@ -3038,11 +3069,6 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "6137": {
           "boss": "Aku'mai",
           "count": 1,
@@ -3057,6 +3083,16 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Shaman",
@@ -3094,6 +3130,10 @@
           "name": "Satyrskin Cloak",
           "quality": "RARE"
         },
+        "273047": {
+          "name": "Unstable Crystalline Shoulderpads",
+          "quality": "RARE"
+        },
         "273289": {
           "name": "Ogre Loincloth",
           "quality": "RARE"
@@ -3123,14 +3163,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1796783375000,
-      "level": 27,
+      "last_login": 1797053006000,
+      "level": 29,
       "professions": {
         "Alchemy": 185,
         "Cooking": 25,
         "First Aid": 150,
         "Fishing": 33,
-        "Herbalism": 150
+        "Herbalism": 157
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3147,7 +3187,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3807,
+          "raw": 4032,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3177,7 +3217,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4088,
+          "raw": 4313,
           "tier": 4
         },
         "Powderfuse": {
@@ -3192,12 +3232,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5077,
+          "raw": 5302,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3116,
+          "raw": 4016,
           "tier": 4
         },
         "Windshapers": {
@@ -3208,19 +3248,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 31,
+        "critters": 41,
         "deaths": 19,
-        "drinks": 73,
-        "flights": 53,
+        "drinks": 84,
+        "flights": 57,
         "food": 11,
-        "health_potions": 18,
-        "hearths": 20,
-        "killing_blows": 965,
-        "mana_potions": 23,
-        "mobs": 2184,
-        "quests": 196
+        "health_potions": 19,
+        "hearths": 21,
+        "honorable_kills": 1,
+        "killing_blows": 1013,
+        "mana_potions": 25,
+        "mobs": 2650,
+        "quests": 209
       },
-      "xp": 22911
+      "xp": 26821
     },
     "us:tired-mexican": {
       "achievements": {
@@ -3358,6 +3399,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
@@ -3437,6 +3479,7 @@
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "684": "Conqueror of the Lair",
         "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater",
@@ -3452,6 +3495,7 @@
       "achievements": {
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
+        "62031": "Novice Spelunker",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
