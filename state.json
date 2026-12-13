@@ -687,12 +687,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797091239000,
+      "last_login": 1797170181000,
       "level": 27,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 150,
-        "Skinning": 190
+        "Skinning": 194
       },
       "race": "Orc",
       "raids": {},
@@ -703,9 +703,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8928,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9097,
+          "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
@@ -719,7 +719,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11941,
+          "raw": 12110,
           "tier": 5
         },
         "Powderfuse": {
@@ -734,29 +734,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6016,
+          "raw": 6410,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4165,
+          "raw": 4615,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 21,
-        "deaths": 12,
+        "critters": 22,
+        "deaths": 13,
         "drinks": 4,
         "flights": 18,
         "food": 5,
         "health_potions": 4,
         "hearths": 12,
-        "killing_blows": 1023,
-        "mobs": 1672,
-        "quests": 172
+        "killing_blows": 1073,
+        "mobs": 1754,
+        "quests": 178
       },
-      "xp": 886
+      "xp": 25762
     },
     "us:bocus-cho": {
       "achievements": {
