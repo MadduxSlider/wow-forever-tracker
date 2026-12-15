@@ -57,11 +57,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797283724000,
-      "level": 22,
+      "last_login": 1797311392000,
+      "level": 23,
       "professions": {
         "Cooking": 1,
-        "Enchanting": 150,
+        "Enchanting": 154,
         "First Aid": 51,
         "Tailoring": 142
       },
@@ -75,7 +75,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8511,
+          "raw": 8561,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -95,7 +95,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11205,
+          "raw": 11255,
           "tier": 5
         },
         "Powderfuse": {
@@ -110,12 +110,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4741,
+          "raw": 4791,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3321,
+          "raw": 3521,
           "tier": 4
         }
       },
@@ -123,15 +123,15 @@
       "stats": {
         "deaths": 25,
         "drinks": 2,
-        "flights": 21,
+        "flights": 23,
         "food": 22,
         "health_potions": 15,
-        "hearths": 11,
-        "killing_blows": 674,
-        "mobs": 965,
-        "quests": 157
+        "hearths": 12,
+        "killing_blows": 748,
+        "mobs": 1039,
+        "quests": 158
       },
-      "xp": 22094
+      "xp": 3291
     },
     "us:arnim-rath": {
       "achievements": {
@@ -248,7 +248,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797289361000,
+      "last_login": 1797294640000,
       "level": 35,
       "professions": {
         "Cooking": 225,
@@ -342,7 +342,8 @@
       "achievements": {
         "61997": "Novice Paladin",
         "62015": "Journeyman Blacksmith",
-        "62031": "Novice Spelunker"
+        "62031": "Novice Spelunker",
+        "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
         "1092": {
@@ -391,7 +392,8 @@
       "earned_achievements": [
         "Novice Paladin",
         "Novice Spelunker",
-        "Journeyman Blacksmith"
+        "Journeyman Blacksmith",
+        "Explore Stonetalon Mountains"
       ],
       "gear": {
         "14147": {
@@ -404,6 +406,10 @@
         },
         "250497": {
           "name": "Crusader's Chain Leggings",
+          "quality": "RARE"
+        },
+        "250502": {
+          "name": "Crusader's Chain Helm",
           "quality": "RARE"
         },
         "250560": {
@@ -487,14 +493,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797286915000,
+      "last_login": 1797343361000,
       "level": 34,
       "professions": {
         "Blacksmithing": 156,
         "Cooking": 170,
         "First Aid": 180,
         "Fishing": 150,
-        "Mining": 197
+        "Mining": 199
       },
       "race": "Undead",
       "raids": {},
@@ -511,7 +517,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7588,
+          "raw": 7801,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -536,7 +542,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10858,
+          "raw": 11108,
           "tier": 5
         },
         "Powderfuse": {
@@ -551,12 +557,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8306,
+          "raw": 8668,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19447,
+          "raw": 19585,
           "tier": 5
         }
       },
@@ -564,18 +570,18 @@
       "stats": {
         "critters": 75,
         "deaths": 6,
-        "drinks": 86,
-        "flights": 141,
+        "drinks": 87,
+        "flights": 143,
         "food": 51,
-        "health_potions": 26,
-        "hearths": 62,
+        "health_potions": 27,
+        "hearths": 63,
         "honorable_kills": 1,
-        "killing_blows": 3971,
+        "killing_blows": 4052,
         "mana_potions": 3,
-        "mobs": 5994,
-        "quests": 368
+        "mobs": 6078,
+        "quests": 374
       },
-      "xp": 27045
+      "xp": 34389
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1288,6 +1294,7 @@
         "62002": "Master Priest",
         "62003": "Novice Rogue",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
@@ -1357,7 +1364,8 @@
         "Novice Spelunker",
         "Journeyman Alchemist",
         "Novice Druid",
-        "Conqueror of the Lair"
+        "Conqueror of the Lair",
+        "Expert Alchemist"
       ],
       "gear": {
         "12994": {
@@ -1445,7 +1453,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797279919000,
+      "last_login": 1797352327000,
       "level": 34,
       "professions": {
         "Blacksmithing": 185,
@@ -1523,7 +1531,7 @@
         "critters": 43,
         "deaths": 9,
         "drinks": 43,
-        "flights": 85,
+        "flights": 86,
         "food": 15,
         "health_potions": 10,
         "hearths": 55,
@@ -2045,7 +2053,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797037065000,
+      "last_login": 1797294684000,
       "level": 22,
       "professions": {
         "Cooking": 10,
@@ -3068,6 +3076,8 @@
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
+        "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
@@ -3081,7 +3091,8 @@
       "dungeons": {},
       "earned_achievements": [
         "Explore Stonetalon Mountains",
-        "Novice Warrior"
+        "Novice Warrior",
+        "Explore Tirisfal Glades"
       ],
       "gear": {
         "14147": {
@@ -3113,7 +3124,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797091560000,
+      "last_login": 1797345343000,
       "level": 25,
       "professions": {
         "Blacksmithing": 150,
@@ -3315,7 +3326,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797219378000,
+      "last_login": 1797302491000,
       "level": 31,
       "professions": {
         "Alchemy": 195,
@@ -3340,11 +3351,6 @@
         "Booty Bay": {
           "name": "Neutral",
           "raw": 1302,
-          "tier": 3
-        },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -3565,6 +3571,7 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "847": "Explore Stonetalon Mountains"
       },
       "mounts": {}
@@ -3584,7 +3591,8 @@
       "achievements": {
         "61997": "Novice Paladin",
         "62015": "Journeyman Blacksmith",
-        "62031": "Novice Spelunker"
+        "62031": "Novice Spelunker",
+        "847": "Explore Stonetalon Mountains"
       },
       "mounts": {
         "3111": "Cerulean Prideclaw",
@@ -3639,6 +3647,7 @@
         "62002": "Master Priest",
         "62003": "Novice Rogue",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
