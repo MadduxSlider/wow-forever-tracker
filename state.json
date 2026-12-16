@@ -162,6 +162,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -248,12 +253,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797294640000,
+      "last_login": 1797386145000,
       "level": 35,
       "professions": {
         "Cooking": 225,
         "Enchanting": 165,
-        "First Aid": 131,
+        "First Aid": 137,
         "Fishing": 225,
         "Tailoring": 116
       },
@@ -324,19 +329,19 @@
       "spec": "Affliction",
       "stats": {
         "critters": 27,
-        "deaths": 38,
+        "deaths": 39,
         "drinks": 9,
         "flights": 71,
-        "food": 92,
+        "food": 97,
         "health_potions": 1,
-        "hearths": 44,
+        "hearths": 45,
         "honorable_kills": 1,
-        "killing_blows": 2118,
+        "killing_blows": 2217,
         "mana_potions": 1,
-        "mobs": 3639,
-        "quests": 311
+        "mobs": 3935,
+        "quests": 314
       },
-      "xp": 37047
+      "xp": 64418
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -365,6 +370,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -493,12 +503,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797343361000,
-      "level": 34,
+      "last_login": 1797392188000,
+      "level": 35,
       "professions": {
         "Blacksmithing": 156,
         "Cooking": 170,
-        "First Aid": 180,
+        "First Aid": 209,
         "Fishing": 150,
         "Mining": 199
       },
@@ -517,7 +527,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7801,
+          "raw": 8076,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -542,7 +552,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11108,
+          "raw": 11233,
           "tier": 5
         },
         "Powderfuse": {
@@ -557,12 +567,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8668,
+          "raw": 8793,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19585,
+          "raw": 20085,
           "tier": 5
         }
       },
@@ -570,18 +580,18 @@
       "stats": {
         "critters": 75,
         "deaths": 6,
-        "drinks": 87,
-        "flights": 143,
+        "drinks": 90,
+        "flights": 149,
         "food": 51,
         "health_potions": 27,
-        "hearths": 63,
+        "hearths": 65,
         "honorable_kills": 1,
-        "killing_blows": 4052,
+        "killing_blows": 4180,
         "mana_potions": 3,
-        "mobs": 6078,
-        "quests": 374
+        "mobs": 6378,
+        "quests": 384
       },
-      "xp": 34389
+      "xp": 13931
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -950,6 +960,7 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
@@ -972,6 +983,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -1061,10 +1077,18 @@
         "6910": {
           "name": "Leech Pants",
           "quality": "RARE"
+        },
+        "9452": {
+          "name": "Hydrocane",
+          "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797280625000,
-      "level": 34,
+      "last_login": 1797390970000,
+      "level": 35,
       "professions": {
         "Cooking": 180,
         "Enchanting": 150,
@@ -1087,7 +1111,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11587,
+          "raw": 11650,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1112,7 +1136,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13075,
+          "raw": 13212,
           "tier": 5
         },
         "Powderfuse": {
@@ -1126,13 +1150,13 @@
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8965,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9027,
+          "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6448,
+          "raw": 6623,
           "tier": 4
         }
       },
@@ -1140,16 +1164,16 @@
       "stats": {
         "critters": 45,
         "deaths": 20,
-        "drinks": 539,
-        "flights": 43,
+        "drinks": 558,
+        "flights": 44,
         "food": 83,
         "health_potions": 13,
-        "hearths": 23,
-        "killing_blows": 1714,
-        "mobs": 3780,
-        "quests": 237
+        "hearths": 24,
+        "killing_blows": 1805,
+        "mobs": 4067,
+        "quests": 245
       },
-      "xp": 51714
+      "xp": 49822
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1328,6 +1352,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -1448,13 +1477,25 @@
           "name": "Sporid Cape",
           "quality": "RARE"
         },
+        "6725": {
+          "name": "Marbled Buckler",
+          "quality": "RARE"
+        },
         "7002": {
           "name": "Arctic Buckler",
           "quality": "RARE"
+        },
+        "9461": {
+          "name": "Charged Gear of the Knight",
+          "quality": "RARE"
+        },
+        "9625": {
+          "name": "Dual Reinforced Leggings",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797352327000,
-      "level": 34,
+      "last_login": 1797387819000,
+      "level": 35,
       "professions": {
         "Blacksmithing": 185,
         "Cooking": 21,
@@ -1482,7 +1523,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5667,
+          "raw": 5743,
           "tier": 4
         },
         "Earthen Ring": {
@@ -1502,7 +1543,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7523,
+          "raw": 7676,
           "tier": 4
         },
         "Powderfuse": {
@@ -1517,12 +1558,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5394,
+          "raw": 5624,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15113,
+          "raw": 15189,
           "tier": 5
         }
       },
@@ -1530,17 +1571,17 @@
       "stats": {
         "critters": 43,
         "deaths": 9,
-        "drinks": 43,
-        "flights": 86,
-        "food": 15,
+        "drinks": 49,
+        "flights": 89,
+        "food": 16,
         "health_potions": 10,
-        "hearths": 55,
-        "killing_blows": 1748,
-        "mana_potions": 15,
-        "mobs": 3260,
-        "quests": 254
+        "hearths": 56,
+        "killing_blows": 1809,
+        "mana_potions": 18,
+        "mobs": 3556,
+        "quests": 262
       },
-      "xp": 36410
+      "xp": 33536
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -1694,12 +1735,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797276753000,
+      "last_login": 1797382498000,
       "level": 34,
       "professions": {
         "Cooking": 1,
-        "Engineering": 179,
-        "Mining": 153
+        "Engineering": 186,
+        "Mining": 161
       },
       "race": "Troll",
       "raids": {},
@@ -1783,19 +1824,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 51,
-        "deaths": 67,
+        "deaths": 69,
         "drinks": 228,
-        "flights": 98,
+        "flights": 100,
         "food": 12,
         "health_potions": 21,
-        "hearths": 20,
+        "hearths": 21,
         "honorable_kills": 237,
-        "killing_blows": 2122,
+        "killing_blows": 2126,
         "mana_potions": 9,
-        "mobs": 3697,
+        "mobs": 3701,
         "quests": 261
       },
-      "xp": 12976
+      "xp": 18067
     },
     "us:dio-nysus": {
       "achievements": {
@@ -1803,6 +1844,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
+        "62018": "Journeyman Enchanter",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
@@ -1832,6 +1874,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -1915,8 +1962,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797262376000,
-      "level": 34,
+      "last_login": 1797387700000,
+      "level": 35,
       "professions": {
         "Alchemy": 225,
         "Cooking": 213,
@@ -2001,18 +2048,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 53,
-        "deaths": 73,
+        "deaths": 74,
         "drinks": 13,
         "flights": 41,
         "food": 59,
         "health_potions": 42,
-        "hearths": 42,
-        "killing_blows": 1939,
+        "hearths": 43,
+        "killing_blows": 2018,
         "mana_potions": 8,
-        "mobs": 3668,
-        "quests": 283
+        "mobs": 3964,
+        "quests": 287
       },
-      "xp": 46417
+      "xp": 18650
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -2053,21 +2100,21 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797294684000,
-      "level": 22,
+      "last_login": 1797380989000,
+      "level": 23,
       "professions": {
         "Cooking": 10,
-        "First Aid": 69,
+        "First Aid": 78,
         "Fishing": 75,
-        "Herbalism": 109,
-        "Mining": 68
+        "Herbalism": 113,
+        "Mining": 80
       },
       "race": "Windshaper Skyborne",
       "raids": {},
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 864,
+          "raw": 1117,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -2077,7 +2124,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3222,
+          "raw": 3291,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2092,12 +2139,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 864,
+          "raw": 1117,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 864,
+          "raw": 1117,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -2107,27 +2154,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3560,
+          "raw": 3628,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 864,
+          "raw": 1117,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1229,
+          "raw": 1735,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4525,
+          "raw": 4800,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4050,
+          "raw": 4118,
           "tier": 4
         },
         "Windshapers": {
@@ -2141,15 +2188,15 @@
         "critters": 5,
         "deaths": 8,
         "drinks": 4,
-        "flights": 15,
-        "food": 5,
+        "flights": 18,
+        "food": 6,
         "health_potions": 6,
-        "hearths": 20,
-        "killing_blows": 724,
-        "mobs": 1372,
-        "quests": 187
+        "hearths": 21,
+        "killing_blows": 769,
+        "mobs": 1417,
+        "quests": 195
       },
-      "xp": 22277
+      "xp": 3627
     },
     "us:gelato-delicioso": {
       "achievements": {
@@ -2180,6 +2227,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -2321,8 +2373,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797265701000,
-      "level": 35,
+      "last_login": 1797387776000,
+      "level": 36,
       "professions": {
         "Cooking": 190,
         "First Aid": 192,
@@ -2345,7 +2397,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5841,
+          "raw": 5866,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2375,7 +2427,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7360,
+          "raw": 7460,
           "tier": 4
         },
         "Powderfuse": {
@@ -2390,12 +2442,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9227,
+          "raw": 9252,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5847,
+          "raw": 5872,
           "tier": 4
         },
         "Windshapers": {
@@ -2408,17 +2460,17 @@
       "stats": {
         "critters": 73,
         "deaths": 23,
-        "drinks": 123,
-        "flights": 91,
+        "drinks": 125,
+        "flights": 92,
         "food": 53,
         "health_potions": 15,
         "hearths": 25,
-        "killing_blows": 2640,
+        "killing_blows": 2695,
         "mana_potions": 14,
-        "mobs": 5119,
-        "quests": 317
+        "mobs": 5415,
+        "quests": 323
       },
-      "xp": 59626
+      "xp": 36967
     },
     "us:guy-noir": {
       "achievements": {
@@ -2761,6 +2813,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -2801,6 +2858,14 @@
           "name": "Spiked Shell Band",
           "quality": "RARE"
         },
+        "274042": {
+          "name": "Skullduggery Belt",
+          "quality": "RARE"
+        },
+        "274068": {
+          "name": "Thermaplugg Medal of Honor",
+          "quality": "RARE"
+        },
         "3230": {
           "name": "Black Wolf Bracers",
           "quality": "RARE"
@@ -2816,10 +2881,14 @@
         "6468": {
           "name": "Deviate Scale Belt",
           "quality": "RARE"
+        },
+        "9624": {
+          "name": "Triprunner Dungarees",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797215171000,
-      "level": 32,
+      "last_login": 1797391512000,
+      "level": 33,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 101,
@@ -2845,12 +2914,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2385,
+          "raw": 2460,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4676,
+          "raw": 4738,
           "tier": 4
         },
         "Earthen Ring": {
@@ -2875,7 +2944,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5201,
+          "raw": 5413,
           "tier": 4
         },
         "Powderfuse": {
@@ -2890,12 +2959,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6715,
+          "raw": 6777,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6235,
+          "raw": 6335,
           "tier": 4
         },
         "Windshapers": {
@@ -2908,18 +2977,18 @@
       "stats": {
         "critters": 58,
         "deaths": 50,
-        "drinks": 32,
-        "flights": 35,
-        "food": 18,
-        "health_potions": 16,
+        "drinks": 33,
+        "flights": 38,
+        "food": 19,
+        "health_potions": 17,
         "hearths": 11,
         "honorable_kills": 1,
-        "killing_blows": 1665,
+        "killing_blows": 1732,
         "mana_potions": 7,
-        "mobs": 3387,
-        "quests": 237
+        "mobs": 3675,
+        "quests": 247
       },
-      "xp": 6751
+      "xp": 1881
     },
     "us:nona-velsargres": {
       "achievements": {
@@ -3221,6 +3290,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -3324,12 +3398,20 @@
         "888": {
           "name": "Naga Battle Gloves",
           "quality": "RARE"
+        },
+        "9447": {
+          "name": "Electrocutioner Lagnut",
+          "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797302491000,
-      "level": 31,
+      "last_login": 1797395088000,
+      "level": 32,
       "professions": {
-        "Alchemy": 195,
+        "Alchemy": 196,
         "Cooking": 25,
         "First Aid": 150,
         "Fishing": 33,
@@ -3355,7 +3437,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4345,
+          "raw": 4370,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3385,7 +3467,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4626,
+          "raw": 4726,
           "tier": 4
         },
         "Powderfuse": {
@@ -3400,12 +3482,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6040,
+          "raw": 6065,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4366,
+          "raw": 4391,
           "tier": 4
         },
         "Windshapers": {
@@ -3418,18 +3500,18 @@
       "stats": {
         "critters": 41,
         "deaths": 20,
-        "drinks": 98,
-        "flights": 64,
+        "drinks": 102,
+        "flights": 69,
         "food": 11,
         "health_potions": 21,
         "hearths": 22,
         "honorable_kills": 1,
-        "killing_blows": 1129,
+        "killing_blows": 1140,
         "mana_potions": 25,
-        "mobs": 3156,
-        "quests": 233
+        "mobs": 3444,
+        "quests": 241
       },
-      "xp": 42789
+      "xp": 42776
     },
     "us:tired-mexican": {
       "achievements": {
