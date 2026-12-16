@@ -687,6 +687,7 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
@@ -749,7 +750,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797263967000,
+      "last_login": 1797442892000,
       "level": 28,
       "professions": {
         "Cooking": 1,
@@ -772,11 +773,6 @@
         "Durotar Supply and Logistics": {
           "name": "Neutral",
           "raw": 175,
-          "tier": 3
-        },
-        "Earthen Ring": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Everlook": {
@@ -1087,8 +1083,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797390970000,
-      "level": 35,
+      "last_login": 1797443619000,
+      "level": 36,
       "professions": {
         "Cooking": 180,
         "Enchanting": 150,
@@ -1111,7 +1107,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11650,
+          "raw": 11825,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1136,7 +1132,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13212,
+          "raw": 13462,
           "tier": 5
         },
         "Powderfuse": {
@@ -1151,12 +1147,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9027,
+          "raw": 9652,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6623,
+          "raw": 6798,
           "tier": 4
         }
       },
@@ -1165,15 +1161,15 @@
         "critters": 45,
         "deaths": 20,
         "drinks": 558,
-        "flights": 44,
+        "flights": 47,
         "food": 83,
         "health_potions": 13,
         "hearths": 24,
-        "killing_blows": 1805,
-        "mobs": 4067,
-        "quests": 245
+        "killing_blows": 1816,
+        "mobs": 4084,
+        "quests": 253
       },
-      "xp": 49822
+      "xp": 832
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1494,7 +1490,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797387819000,
+      "last_login": 1797440346000,
       "level": 35,
       "professions": {
         "Blacksmithing": 185,
@@ -3193,7 +3189,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797345343000,
+      "last_login": 1797443100000,
       "level": 25,
       "professions": {
         "Blacksmithing": 150,
@@ -3259,7 +3255,7 @@
       "stats": {
         "critters": 1,
         "deaths": 15,
-        "flights": 21,
+        "flights": 22,
         "food": 1,
         "health_potions": 7,
         "hearths": 10,
