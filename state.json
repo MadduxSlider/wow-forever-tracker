@@ -1742,6 +1742,10 @@
           "name": "Bearded Boneaxe",
           "quality": "RARE"
         },
+        "4197": {
+          "name": "Berylline Pads",
+          "quality": "RARE"
+        },
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
@@ -1751,12 +1755,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797463440000,
-      "level": 34,
+      "last_login": 1797545036000,
+      "level": 35,
       "professions": {
         "Cooking": 1,
         "Engineering": 198,
-        "Mining": 169
+        "Mining": 173
       },
       "race": "Troll",
       "raids": {},
@@ -1768,17 +1772,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -8375,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2597,
+          "raw": 2942,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11070,
+          "raw": 11307,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1793,27 +1797,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2522,
+          "raw": 2732,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2522,
+          "raw": 2732,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11151,
+          "raw": 11388,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2522,
+          "raw": 2732,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4470,
+          "raw": 4755,
           "tier": 4
         },
         "The Defilers": {
@@ -1823,12 +1827,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7926,
+          "raw": 8238,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5150,
+          "raw": 5500,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -1840,19 +1844,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 51,
-        "deaths": 69,
-        "drinks": 230,
-        "flights": 106,
-        "food": 12,
-        "health_potions": 21,
+        "deaths": 70,
+        "drinks": 236,
+        "flights": 114,
+        "food": 13,
+        "health_potions": 24,
         "hearths": 21,
         "honorable_kills": 237,
-        "killing_blows": 2181,
-        "mana_potions": 9,
-        "mobs": 3848,
-        "quests": 267
+        "killing_blows": 2342,
+        "mana_potions": 10,
+        "mobs": 4015,
+        "quests": 286
       },
-      "xp": 21880
+      "xp": 52480
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2125,8 +2129,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797468522000,
-      "level": 23,
+      "last_login": 1797547304000,
+      "level": 24,
       "professions": {
         "Cooking": 10,
         "First Aid": 78,
@@ -2139,7 +2143,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1217,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -2149,7 +2153,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3300,
+          "raw": 3400,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2164,12 +2168,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1217,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1217,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -2179,27 +2183,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3637,
+          "raw": 3737,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1217,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1735,
+          "raw": 1935,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4835,
+          "raw": 5122,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4127,
+          "raw": 4340,
           "tier": 4
         },
         "Windshapers": {
@@ -2213,15 +2217,15 @@
         "critters": 8,
         "deaths": 8,
         "drinks": 4,
-        "flights": 19,
+        "flights": 26,
         "food": 6,
         "health_potions": 6,
-        "hearths": 21,
+        "hearths": 22,
         "killing_blows": 802,
         "mobs": 1663,
-        "quests": 197
+        "quests": 207
       },
-      "xp": 13213
+      "xp": 10033
     },
     "us:gelato-delicioso": {
       "achievements": {
