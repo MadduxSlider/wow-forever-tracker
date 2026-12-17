@@ -678,6 +678,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61994": "Novice Mage",
+        "62003": "Novice Rogue",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -750,7 +751,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797442892000,
+      "last_login": 1797529685000,
       "level": 28,
       "professions": {
         "Cooking": 1,
@@ -830,6 +831,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61994": "Novice Mage",
+        "62003": "Novice Rogue",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -857,7 +859,8 @@
       "class": "Rogue",
       "dungeons": {},
       "earned_achievements": [
-        "Journeyman Alchemist"
+        "Journeyman Alchemist",
+        "Novice Rogue"
       ],
       "gear": {
         "14151": {
@@ -873,13 +876,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797463333000,
-      "level": 22,
+      "last_login": 1797529440000,
+      "level": 25,
       "professions": {
         "Alchemy": 150,
         "Cooking": 1,
         "First Aid": 80,
-        "Herbalism": 137
+        "Herbalism": 150
       },
       "race": "Undead",
       "raids": {},
@@ -891,12 +894,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 997,
+          "raw": 1347,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3003,
+          "raw": 3443,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -906,37 +909,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 997,
+          "raw": 1347,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 997,
+          "raw": 1347,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3772,
+          "raw": 4643,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 997,
+          "raw": 1347,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1495,
+          "raw": 2195,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2047,
+          "raw": 2813,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11387,
+          "raw": 11865,
           "tier": 5
         }
       },
@@ -944,20 +947,21 @@
       "stats": {
         "critters": 3,
         "deaths": 12,
-        "flights": 9,
+        "flights": 11,
         "food": 3,
-        "health_potions": 4,
-        "hearths": 9,
-        "killing_blows": 861,
-        "mobs": 1266,
-        "quests": 141
+        "health_potions": 5,
+        "hearths": 11,
+        "killing_blows": 994,
+        "mobs": 1430,
+        "quests": 167
       },
-      "xp": 17197
+      "xp": 683
     },
     "us:cora-avatar": {
       "achievements": {
         "61499": "Novice Warrior",
         "61994": "Novice Mage",
+        "62003": "Novice Rogue",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -1094,7 +1098,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797455787000,
+      "last_login": 1797529484000,
       "level": 36,
       "professions": {
         "Cooking": 180,
@@ -1188,6 +1192,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
+        "62018": "Journeyman Enchanter",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
@@ -1224,7 +1229,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797265753000,
+      "last_login": 1797533853000,
       "level": 22,
       "professions": {
         "Blacksmithing": 150,
@@ -3157,6 +3162,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61994": "Novice Mage",
+        "62003": "Novice Rogue",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -3213,7 +3219,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797443100000,
+      "last_login": 1797529545000,
       "level": 25,
       "professions": {
         "Blacksmithing": 150,
@@ -3664,6 +3670,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61994": "Novice Mage",
+        "62003": "Novice Rogue",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
