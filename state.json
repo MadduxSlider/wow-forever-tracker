@@ -253,14 +253,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797386145000,
-      "level": 35,
+      "last_login": 1797458268000,
+      "level": 36,
       "professions": {
         "Cooking": 225,
         "Enchanting": 165,
-        "First Aid": 137,
+        "First Aid": 150,
         "Fishing": 225,
-        "Tailoring": 116
+        "Tailoring": 119
       },
       "race": "Undead",
       "raids": {},
@@ -277,7 +277,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6522,
+          "raw": 6585,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -302,7 +302,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8480,
+          "raw": 8542,
           "tier": 4
         },
         "Powderfuse": {
@@ -317,12 +317,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6633,
+          "raw": 6883,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16018,
+          "raw": 16081,
           "tier": 5
         }
       },
@@ -331,17 +331,17 @@
         "critters": 27,
         "deaths": 39,
         "drinks": 9,
-        "flights": 71,
+        "flights": 75,
         "food": 97,
         "health_potions": 1,
-        "hearths": 45,
+        "hearths": 46,
         "honorable_kills": 1,
-        "killing_blows": 2217,
+        "killing_blows": 2225,
         "mana_potions": 1,
-        "mobs": 3935,
-        "quests": 314
+        "mobs": 3960,
+        "quests": 317
       },
-      "xp": 64418
+      "xp": 4372
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -839,9 +839,15 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -861,15 +867,19 @@
         "15443": {
           "name": "Kris of Orgrimmar",
           "quality": "RARE"
+        },
+        "5404": {
+          "name": "Serpent's Shoulders",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797284278000,
+      "last_login": 1797463333000,
       "level": 22,
       "professions": {
         "Alchemy": 150,
         "Cooking": 1,
         "First Aid": 80,
-        "Herbalism": 132
+        "Herbalism": 137
       },
       "race": "Undead",
       "raids": {},
@@ -932,16 +942,17 @@
       },
       "spec": "Combat",
       "stats": {
+        "critters": 3,
         "deaths": 12,
         "flights": 9,
         "food": 3,
         "health_potions": 4,
-        "hearths": 8,
-        "killing_blows": 778,
-        "mobs": 1026,
+        "hearths": 9,
+        "killing_blows": 861,
+        "mobs": 1266,
         "quests": 141
       },
-      "xp": 7671
+      "xp": 17197
     },
     "us:cora-avatar": {
       "achievements": {
@@ -1083,7 +1094,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797443619000,
+      "last_login": 1797455787000,
       "level": 36,
       "professions": {
         "Cooking": 180,
@@ -1107,7 +1118,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11825,
+          "raw": 11868,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1132,7 +1143,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13462,
+          "raw": 13506,
           "tier": 5
         },
         "Powderfuse": {
@@ -1147,12 +1158,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9652,
+          "raw": 9790,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6798,
+          "raw": 6880,
           "tier": 4
         }
       },
@@ -1161,15 +1172,15 @@
         "critters": 45,
         "deaths": 20,
         "drinks": 558,
-        "flights": 47,
+        "flights": 49,
         "food": 83,
         "health_potions": 13,
-        "hearths": 24,
+        "hearths": 25,
         "killing_blows": 1816,
         "mobs": 4084,
-        "quests": 253
+        "quests": 257
       },
-      "xp": 832
+      "xp": 4838
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1710,6 +1721,10 @@
           "name": "Dark Ritual Leggings",
           "quality": "RARE"
         },
+        "279844": {
+          "name": "Striking Staff",
+          "quality": "RARE"
+        },
         "284383": {
           "name": "Faerie Dragon's Skin",
           "quality": "RARE"
@@ -1731,12 +1746,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797382498000,
+      "last_login": 1797463440000,
       "level": 34,
       "professions": {
         "Cooking": 1,
-        "Engineering": 186,
-        "Mining": 161
+        "Engineering": 198,
+        "Mining": 169
       },
       "race": "Troll",
       "raids": {},
@@ -1762,9 +1777,9 @@
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Friendly",
-          "raw": 5000,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9525,
+          "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -1821,18 +1836,18 @@
       "stats": {
         "critters": 51,
         "deaths": 69,
-        "drinks": 228,
-        "flights": 100,
+        "drinks": 230,
+        "flights": 106,
         "food": 12,
         "health_potions": 21,
         "hearths": 21,
         "honorable_kills": 237,
-        "killing_blows": 2126,
+        "killing_blows": 2181,
         "mana_potions": 9,
-        "mobs": 3701,
-        "quests": 261
+        "mobs": 3848,
+        "quests": 267
       },
-      "xp": 18067
+      "xp": 21880
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2066,6 +2081,11 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -2091,19 +2111,23 @@
           "name": "Chasm Walkers",
           "quality": "RARE"
         },
+        "273137": {
+          "name": "Skum's Bucket",
+          "quality": "RARE"
+        },
         "5199": {
           "name": "Smelting Pants",
           "quality": "RARE"
         }
       },
-      "last_login": 1797380989000,
+      "last_login": 1797468522000,
       "level": 23,
       "professions": {
         "Cooking": 10,
         "First Aid": 78,
         "Fishing": 75,
-        "Herbalism": 113,
-        "Mining": 80
+        "Herbalism": 118,
+        "Mining": 82
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -2120,7 +2144,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3291,
+          "raw": 3300,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2150,7 +2174,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3628,
+          "raw": 3637,
           "tier": 4
         },
         "Powderfuse": {
@@ -2165,12 +2189,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4800,
+          "raw": 4835,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4118,
+          "raw": 4127,
           "tier": 4
         },
         "Windshapers": {
@@ -2181,18 +2205,18 @@
       },
       "spec": "Balance",
       "stats": {
-        "critters": 5,
+        "critters": 8,
         "deaths": 8,
         "drinks": 4,
-        "flights": 18,
+        "flights": 19,
         "food": 6,
         "health_potions": 6,
         "hearths": 21,
-        "killing_blows": 769,
-        "mobs": 1417,
-        "quests": 195
+        "killing_blows": 802,
+        "mobs": 1663,
+        "quests": 197
       },
-      "xp": 3627
+      "xp": 13213
     },
     "us:gelato-delicioso": {
       "achievements": {
