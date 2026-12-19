@@ -683,6 +683,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -751,7 +752,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797560338000,
+      "last_login": 1797686927000,
       "level": 28,
       "professions": {
         "Cooking": 1,
@@ -836,6 +837,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -876,7 +878,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797529440000,
+      "last_login": 1797687004000,
       "level": 25,
       "professions": {
         "Alchemy": 150,
@@ -966,6 +968,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -1030,7 +1033,8 @@
         "Journeyman Leatherworker",
         "Journeyman Blacksmith",
         "Journeyman Tailor",
-        "Explore The Barrens"
+        "Explore The Barrens",
+        "Journeyman Engineer"
       ],
       "gear": {
         "14148": {
@@ -1098,7 +1102,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797556884000,
+      "last_login": 1797686663000,
       "level": 36,
       "professions": {
         "Cooking": 180,
@@ -3171,6 +3175,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -3223,7 +3228,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797557490000,
+      "last_login": 1797686768000,
       "level": 25,
       "professions": {
         "Blacksmithing": 150,
@@ -3679,6 +3684,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
