@@ -503,7 +503,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797392188000,
+      "last_login": 1797657557000,
       "level": 35,
       "professions": {
         "Blacksmithing": 156,
@@ -567,7 +567,7 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8793,
+          "raw": 8843,
           "tier": 4
         },
         "Undercity": {
@@ -589,9 +589,9 @@
         "killing_blows": 4180,
         "mana_potions": 3,
         "mobs": 6378,
-        "quests": 384
+        "quests": 385
       },
-      "xp": 13931
+      "xp": 14781
     },
     "us:belgara-bluemoon": {
       "achievements": {
