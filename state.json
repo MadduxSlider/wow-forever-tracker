@@ -482,6 +482,10 @@
           "name": "Shining Silver Breastplate",
           "quality": "RARE"
         },
+        "3844": {
+          "name": "Green Iron Hauberk",
+          "quality": "RARE"
+        },
         "6321": {
           "name": "Silverlaine's Family Seal",
           "quality": "RARE"
@@ -503,14 +507,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797657557000,
-      "level": 35,
+      "last_login": 1797716098000,
+      "level": 36,
       "professions": {
-        "Blacksmithing": 156,
+        "Blacksmithing": 157,
         "Cooking": 170,
-        "First Aid": 209,
+        "First Aid": 210,
         "Fishing": 150,
-        "Mining": 199
+        "Mining": 206
       },
       "race": "Undead",
       "raids": {},
@@ -527,7 +531,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8076,
+          "raw": 8526,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -552,7 +556,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11233,
+          "raw": 11833,
           "tier": 5
         },
         "Powderfuse": {
@@ -566,13 +570,13 @@
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8843,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9818,
+          "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20085,
+          "raw": 20422,
           "tier": 5
         }
       },
@@ -580,18 +584,18 @@
       "stats": {
         "critters": 75,
         "deaths": 6,
-        "drinks": 90,
-        "flights": 149,
-        "food": 51,
-        "health_potions": 27,
-        "hearths": 65,
+        "drinks": 95,
+        "flights": 156,
+        "food": 56,
+        "health_potions": 28,
+        "hearths": 68,
         "honorable_kills": 1,
-        "killing_blows": 4180,
+        "killing_blows": 4344,
         "mana_potions": 3,
-        "mobs": 6378,
-        "quests": 385
+        "mobs": 6545,
+        "quests": 404
       },
-      "xp": 14781
+      "xp": 482
     },
     "us:belgara-bluemoon": {
       "achievements": {
