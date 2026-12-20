@@ -1763,12 +1763,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797718705000,
-      "level": 35,
+      "last_login": 1797732176000,
+      "level": 36,
       "professions": {
         "Cooking": 1,
         "Engineering": 198,
-        "Mining": 173
+        "Mining": 177
       },
       "race": "Troll",
       "raids": {},
@@ -1790,7 +1790,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11307,
+          "raw": 11413,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1815,7 +1815,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11388,
+          "raw": 11438,
           "tier": 5
         },
         "Powderfuse": {
@@ -1828,6 +1828,11 @@
           "raw": 4755,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "The Defilers": {
           "name": "Neutral",
           "raw": 300,
@@ -1835,36 +1840,41 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8238,
+          "raw": 8270,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5500,
+          "raw": 5531,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 460,
           "tier": 3
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 51,
-        "deaths": 70,
-        "drinks": 236,
-        "flights": 114,
+        "deaths": 76,
+        "drinks": 246,
+        "flights": 119,
         "food": 13,
-        "health_potions": 24,
-        "hearths": 21,
+        "health_potions": 25,
+        "hearths": 22,
         "honorable_kills": 237,
-        "killing_blows": 2342,
+        "killing_blows": 2400,
         "mana_potions": 10,
-        "mobs": 4015,
-        "quests": 286
+        "mobs": 4072,
+        "quests": 291
       },
-      "xp": 52480
+      "xp": 17941
     },
     "us:dio-nysus": {
       "achievements": {
