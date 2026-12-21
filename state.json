@@ -251,13 +251,17 @@
         "7001": {
           "name": "Gravestone Scepter",
           "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797631197000,
+      "last_login": 1797885128000,
       "level": 36,
       "professions": {
-        "Cooking": 225,
-        "Enchanting": 192,
+        "Cooking": 253,
+        "Enchanting": 194,
         "First Aid": 150,
         "Fishing": 225,
         "Tailoring": 134
@@ -277,12 +281,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6697,
+          "raw": 6760,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Friendly",
-          "raw": 5000,
+          "raw": 5350,
           "tier": 4
         },
         "Earthen Ring": {
@@ -302,7 +306,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8711,
+          "raw": 8923,
           "tier": 4
         },
         "Powderfuse": {
@@ -317,12 +321,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7277,
+          "raw": 7340,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16193,
+          "raw": 16293,
           "tier": 5
         }
       },
@@ -331,17 +335,17 @@
         "critters": 27,
         "deaths": 39,
         "drinks": 9,
-        "flights": 81,
+        "flights": 87,
         "food": 97,
         "health_potions": 1,
-        "hearths": 48,
+        "hearths": 49,
         "honorable_kills": 1,
-        "killing_blows": 2241,
+        "killing_blows": 2243,
         "mana_potions": 1,
-        "mobs": 3977,
-        "quests": 324
+        "mobs": 3978,
+        "quests": 333
       },
-      "xp": 15330
+      "xp": 43074
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -1763,7 +1767,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797784932000,
+      "last_login": 1797891450000,
       "level": 36,
       "professions": {
         "Cooking": 1,
@@ -1851,20 +1855,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 51,
-        "deaths": 77,
+        "critters": 52,
+        "deaths": 78,
         "drinks": 247,
-        "flights": 122,
+        "flights": 124,
         "food": 13,
         "health_potions": 25,
-        "hearths": 22,
+        "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2420,
+        "killing_blows": 2429,
         "mana_potions": 10,
-        "mobs": 4092,
-        "quests": 300
+        "mobs": 4100,
+        "quests": 304
       },
-      "xp": 40235
+      "xp": 45089
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2137,7 +2141,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797547304000,
+      "last_login": 1797885756000,
       "level": 24,
       "professions": {
         "Cooking": 10,
@@ -2225,7 +2229,7 @@
         "critters": 8,
         "deaths": 8,
         "drinks": 4,
-        "flights": 26,
+        "flights": 28,
         "food": 6,
         "health_potions": 6,
         "hearths": 22,
