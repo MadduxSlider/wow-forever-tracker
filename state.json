@@ -135,6 +135,7 @@
     },
     "us:arnim-rath": {
       "achievements": {
+        "61502": "Novice Druid",
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
         "62031": "Novice Spelunker",
@@ -257,7 +258,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797885128000,
+      "last_login": 1797980206000,
       "level": 36,
       "professions": {
         "Cooking": 253,
@@ -1110,7 +1111,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797686663000,
+      "last_login": 1797973574000,
       "level": 36,
       "professions": {
         "Cooking": 180,
@@ -1186,14 +1187,14 @@
       "spec": "Fire",
       "stats": {
         "critters": 45,
-        "deaths": 20,
-        "drinks": 558,
+        "deaths": 21,
+        "drinks": 567,
         "flights": 49,
-        "food": 83,
-        "health_potions": 13,
+        "food": 93,
+        "health_potions": 14,
         "hearths": 25,
-        "killing_blows": 1816,
-        "mobs": 4084,
+        "killing_blows": 1873,
+        "mobs": 4141,
         "quests": 257
       },
       "xp": 4838
@@ -1241,7 +1242,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797925061000,
+      "last_login": 1797972426000,
       "level": 23,
       "professions": {
         "Blacksmithing": 150,
@@ -1767,7 +1768,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797891450000,
+      "last_login": 1797972593000,
       "level": 36,
       "professions": {
         "Cooking": 1,
@@ -1856,9 +1857,9 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 52,
-        "deaths": 78,
+        "deaths": 79,
         "drinks": 247,
-        "flights": 124,
+        "flights": 125,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
@@ -1866,9 +1867,9 @@
         "killing_blows": 2429,
         "mana_potions": 10,
         "mobs": 4100,
-        "quests": 304
+        "quests": 306
       },
-      "xp": 45089
+      "xp": 50237
     },
     "us:dio-nysus": {
       "achievements": {
@@ -2095,6 +2096,7 @@
     },
     "us:falas-glenranger": {
       "achievements": {
+        "61502": "Novice Druid",
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
         "62031": "Novice Spelunker",
@@ -2102,6 +2104,11 @@
         "855": "Explore Moonglade"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -2121,7 +2128,8 @@
       "class": "Druid",
       "dungeons": {},
       "earned_achievements": [
-        "Novice Spelunker"
+        "Novice Spelunker",
+        "Novice Druid"
       ],
       "gear": {
         "272996": {
@@ -2139,16 +2147,24 @@
         "5199": {
           "name": "Smelting Pants",
           "quality": "RARE"
+        },
+        "6319": {
+          "name": "Girdle of the Blindwatcher",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797885756000,
-      "level": 24,
+      "last_login": 1797980049000,
+      "level": 25,
       "professions": {
         "Cooking": 10,
         "First Aid": 78,
         "Fishing": 75,
-        "Herbalism": 118,
-        "Mining": 82
+        "Herbalism": 119,
+        "Mining": 83
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -2165,7 +2181,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3400,
+          "raw": 3500,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2195,7 +2211,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3737,
+          "raw": 3837,
           "tier": 4
         },
         "Powderfuse": {
@@ -2210,12 +2226,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5122,
+          "raw": 5222,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4340,
+          "raw": 4740,
           "tier": 4
         },
         "Windshapers": {
@@ -2226,24 +2242,25 @@
       },
       "spec": "Balance",
       "stats": {
-        "critters": 8,
+        "critters": 15,
         "deaths": 8,
         "drinks": 4,
-        "flights": 28,
+        "flights": 30,
         "food": 6,
         "health_potions": 6,
-        "hearths": 22,
-        "killing_blows": 802,
-        "mobs": 1663,
-        "quests": 207
+        "hearths": 23,
+        "killing_blows": 811,
+        "mobs": 1781,
+        "quests": 211
       },
-      "xp": 10033
+      "xp": 10242
     },
     "us:gelato-delicioso": {
       "achievements": {
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "778": "Explore Duskwood",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -2302,7 +2319,8 @@
         "Journeyman Leatherworker",
         "Novice Spelunker",
         "Explore Stonetalon Mountains",
-        "Explore Thousand Needles"
+        "Explore Thousand Needles",
+        "Explore Duskwood"
       ],
       "gear": {
         "10412": {
@@ -2414,14 +2432,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797910621000,
-      "level": 37,
+      "last_login": 1797972115000,
+      "level": 38,
       "professions": {
         "Cooking": 190,
         "First Aid": 210,
         "Fishing": 82,
         "Leatherworking": 171,
-        "Skinning": 226
+        "Skinning": 234
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -2438,7 +2456,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6016,
+          "raw": 6616,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2478,7 +2496,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7741,
+          "raw": 8266,
           "tier": 4
         },
         "Powderfuse": {
@@ -2493,12 +2511,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9758,
+          "raw": 9983,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6135,
+          "raw": 6385,
           "tier": 4
         },
         "Windshapers": {
@@ -2511,17 +2529,17 @@
       "stats": {
         "critters": 79,
         "deaths": 25,
-        "drinks": 126,
-        "flights": 95,
-        "food": 53,
-        "health_potions": 16,
+        "drinks": 127,
+        "flights": 96,
+        "food": 54,
+        "health_potions": 17,
         "hearths": 25,
-        "killing_blows": 2900,
-        "mana_potions": 14,
-        "mobs": 5837,
-        "quests": 334
+        "killing_blows": 3028,
+        "mana_potions": 15,
+        "mobs": 5978,
+        "quests": 343
       },
-      "xp": 40467
+      "xp": 19373
     },
     "us:guy-noir": {
       "achievements": {
@@ -3828,6 +3846,7 @@
     },
     "simon": {
       "achievements": {
+        "61502": "Novice Druid",
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
         "62031": "Novice Spelunker",
@@ -3843,6 +3862,7 @@
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "778": "Explore Duskwood",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
