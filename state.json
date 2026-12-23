@@ -7,6 +7,7 @@
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
@@ -29,7 +30,8 @@
         "Expert Alchemist",
         "Explore The Barrens",
         "Journeyman Blacksmith",
-        "Journeyman Enchanter"
+        "Journeyman Enchanter",
+        "Journeyman Tailor"
       ],
       "gear": {
         "14148": {
@@ -57,13 +59,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797311392000,
+      "last_login": 1798050120000,
       "level": 23,
       "professions": {
         "Cooking": 1,
         "Enchanting": 154,
         "First Aid": 51,
-        "Tailoring": 142
+        "Tailoring": 150
       },
       "race": "Orc",
       "raids": {},
@@ -75,7 +77,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8561,
+          "raw": 8648,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -95,7 +97,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11255,
+          "raw": 11342,
           "tier": 5
         },
         "Powderfuse": {
@@ -110,12 +112,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4791,
+          "raw": 4878,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3521,
+          "raw": 4021,
           "tier": 4
         }
       },
@@ -123,15 +125,15 @@
       "stats": {
         "deaths": 25,
         "drinks": 2,
-        "flights": 23,
+        "flights": 25,
         "food": 22,
         "health_potions": 15,
         "hearths": 12,
         "killing_blows": 748,
         "mobs": 1039,
-        "quests": 158
+        "quests": 164
       },
-      "xp": 3291
+      "xp": 11961
     },
     "us:arnim-rath": {
       "achievements": {
@@ -195,6 +197,10 @@
       "gear": {
         "14150": {
           "name": "Robe of Evocation",
+          "quality": "RARE"
+        },
+        "15108": {
+          "name": "Orb of Dar'Orahil",
           "quality": "RARE"
         },
         "15109": {
@@ -262,12 +268,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797990933000,
-      "level": 37,
+      "last_login": 1798060154000,
+      "level": 39,
       "professions": {
-        "Cooking": 253,
-        "Enchanting": 199,
-        "First Aid": 150,
+        "Cooking": 277,
+        "Enchanting": 207,
+        "First Aid": 178,
         "Fishing": 225,
         "Tailoring": 140
       },
@@ -281,12 +287,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1593,
+          "raw": 1668,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6816,
+          "raw": 7496,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -301,56 +307,66 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1593,
+          "raw": 1668,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1593,
+          "raw": 1668,
           "tier": 3
         },
-        "Orgrimmar": {
+        "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 8980,
+          "raw": 7000,
           "tier": 4
+        },
+        "Magram Clan Centaur": {
+          "name": "Hated",
+          "raw": -23000,
+          "tier": 0
+        },
+        "Orgrimmar": {
+          "name": "Honored",
+          "raw": 9678,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1593,
+          "raw": 1668,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2686,
+          "raw": 2836,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7396,
+          "raw": 7982,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16518,
+          "raw": 17138,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 29,
-        "deaths": 39,
+        "deaths": 40,
         "drinks": 9,
-        "flights": 88,
-        "food": 99,
-        "health_potions": 1,
-        "hearths": 50,
+        "flights": 101,
+        "food": 108,
+        "health_potions": 2,
+        "hearths": 53,
         "honorable_kills": 1,
-        "killing_blows": 2314,
+        "killing_blows": 2542,
         "mana_potions": 1,
-        "mobs": 4199,
-        "quests": 336
+        "mobs": 4431,
+        "quests": 374
       },
-      "xp": 22778
+      "xp": 18538
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -3834,6 +3850,7 @@
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
