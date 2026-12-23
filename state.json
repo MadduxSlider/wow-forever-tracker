@@ -2019,14 +2019,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797995722000,
-      "level": 36,
+      "last_login": 1798007831000,
+      "level": 37,
       "professions": {
-        "Alchemy": 225,
+        "Alchemy": 237,
         "Cooking": 213,
         "First Aid": 105,
         "Fishing": 174,
-        "Herbalism": 221
+        "Herbalism": 224
       },
       "race": "Tauren",
       "raids": {},
@@ -2038,7 +2038,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1097,
+          "raw": 1272,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -2053,7 +2053,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7622,
+          "raw": 7960,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2068,55 +2068,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1097,
+          "raw": 1272,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1097,
+          "raw": 1272,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10078,
+          "raw": 10341,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1097,
+          "raw": 1272,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1695,
+          "raw": 1870,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15071,
+          "raw": 15483,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7597,
+          "raw": 8422,
           "tier": 4
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 55,
-        "deaths": 80,
+        "deaths": 82,
         "drinks": 13,
-        "flights": 46,
+        "flights": 49,
         "food": 59,
-        "health_potions": 47,
-        "hearths": 46,
-        "killing_blows": 2114,
-        "mana_potions": 12,
-        "mobs": 4238,
-        "quests": 298
+        "health_potions": 51,
+        "hearths": 47,
+        "killing_blows": 2174,
+        "mana_potions": 14,
+        "mobs": 4309,
+        "quests": 314
       },
-      "xp": 29672
+      "xp": 8864
     },
     "us:falas-glenranger": {
       "achievements": {
@@ -2363,6 +2363,10 @@
           "name": "Warsong Boots",
           "quality": "RARE"
         },
+        "17508": {
+          "name": "Forcestone Buckler",
+          "quality": "RARE"
+        },
         "251533": {
           "name": "Forsaken Greataxe",
           "quality": "RARE"
@@ -2423,12 +2427,20 @@
           "name": "Worgpelt Leggings",
           "quality": "RARE"
         },
+        "274149": {
+          "name": "Thornweaver Drape",
+          "quality": "RARE"
+        },
         "274152": {
           "name": "Roogug's Severed Head",
           "quality": "RARE"
         },
         "279844": {
           "name": "Striking Staff",
+          "quality": "RARE"
+        },
+        "280605": {
+          "name": "Tidebringer's Claw",
           "quality": "RARE"
         },
         "4253": {
@@ -2454,16 +2466,24 @@
         "6902": {
           "name": "Bands of Serra'kis",
           "quality": "RARE"
+        },
+        "7684": {
+          "name": "Bloodmage Mantle",
+          "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
         }
       },
-      "last_login": 1797972115000,
+      "last_login": 1798002322000,
       "level": 38,
       "professions": {
-        "Cooking": 190,
+        "Cooking": 195,
         "First Aid": 210,
         "Fishing": 82,
-        "Leatherworking": 171,
-        "Skinning": 234
+        "Leatherworking": 178,
+        "Skinning": 235
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -2480,12 +2500,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6616,
+          "raw": 6641,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2425,
+          "raw": 2600,
           "tier": 3
         },
         "Earthen Ring": {
@@ -2520,7 +2540,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8266,
+          "raw": 8272,
           "tier": 4
         },
         "Powderfuse": {
@@ -2535,12 +2555,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9983,
+          "raw": 9990,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6385,
+          "raw": 6391,
           "tier": 4
         },
         "Windshapers": {
@@ -2553,23 +2573,24 @@
       "stats": {
         "critters": 79,
         "deaths": 25,
-        "drinks": 127,
-        "flights": 96,
-        "food": 54,
-        "health_potions": 17,
+        "drinks": 128,
+        "flights": 102,
+        "food": 56,
+        "health_potions": 18,
         "hearths": 25,
-        "killing_blows": 3028,
+        "killing_blows": 3089,
         "mana_potions": 15,
-        "mobs": 5978,
-        "quests": 343
+        "mobs": 6091,
+        "quests": 348
       },
-      "xp": 19373
+      "xp": 41639
     },
     "us:guy-noir": {
       "achievements": {
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "778": "Explore Duskwood",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -2597,7 +2618,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797013577000,
+      "last_login": 1798002057000,
       "level": 19,
       "professions": {
         "Cooking": 71,
@@ -3525,14 +3546,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797824591000,
-      "level": 34,
+      "last_login": 1797999659000,
+      "level": 35,
       "professions": {
-        "Alchemy": 214,
+        "Alchemy": 217,
         "Cooking": 25,
-        "First Aid": 175,
+        "First Aid": 195,
         "Fishing": 33,
-        "Herbalism": 197
+        "Herbalism": 205
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3554,7 +3575,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4870,
+          "raw": 5551,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3584,7 +3605,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5188,
+          "raw": 5813,
           "tier": 4
         },
         "Powderfuse": {
@@ -3599,12 +3620,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7221,
+          "raw": 7602,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5547,
+          "raw": 5928,
           "tier": 4
         },
         "Windshapers": {
@@ -3615,20 +3636,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 47,
+        "critters": 49,
         "deaths": 24,
-        "drinks": 122,
-        "flights": 86,
+        "drinks": 129,
+        "flights": 88,
         "food": 12,
         "health_potions": 21,
         "hearths": 22,
         "honorable_kills": 1,
-        "killing_blows": 1277,
-        "mana_potions": 29,
-        "mobs": 3904,
-        "quests": 269
+        "killing_blows": 1333,
+        "mana_potions": 30,
+        "mobs": 4234,
+        "quests": 276
       },
-      "xp": 60627
+      "xp": 61178
     },
     "us:tired-mexican": {
       "achievements": {
