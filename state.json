@@ -544,14 +544,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798085188000,
+      "last_login": 1798137729000,
       "level": 37,
       "professions": {
         "Blacksmithing": 171,
         "Cooking": 181,
         "First Aid": 213,
         "Fishing": 150,
-        "Mining": 213
+        "Mining": 216
       },
       "race": "Undead",
       "raids": {},
@@ -567,9 +567,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8963,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9151,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -593,7 +593,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12271,
+          "raw": 12383,
           "tier": 5
         },
         "Powderfuse": {
@@ -608,12 +608,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11156,
+          "raw": 11268,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21422,
+          "raw": 21797,
           "tier": 6
         }
       },
@@ -621,18 +621,18 @@
       "stats": {
         "critters": 77,
         "deaths": 7,
-        "drinks": 121,
-        "flights": 167,
+        "drinks": 122,
+        "flights": 170,
         "food": 59,
         "health_potions": 31,
-        "hearths": 75,
+        "hearths": 76,
         "honorable_kills": 1,
-        "killing_blows": 4712,
+        "killing_blows": 4788,
         "mana_potions": 5,
-        "mobs": 7336,
-        "quests": 426
+        "mobs": 7411,
+        "quests": 431
       },
-      "xp": 46559
+      "xp": 71055
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1802,11 +1802,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798074756000,
-      "level": 36,
+      "last_login": 1798150672000,
+      "level": 37,
       "professions": {
         "Cooking": 1,
-        "Engineering": 200,
+        "Engineering": 205,
         "Mining": 181
       },
       "race": "Troll",
@@ -1823,18 +1823,13 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2943,
-          "tier": 3
-        },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3018,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11445,
+          "raw": 11901,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1849,27 +1844,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2733,
+          "raw": 2808,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2733,
+          "raw": 2820,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11563,
+          "raw": 11888,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2733,
+          "raw": 2808,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4756,
+          "raw": 4893,
           "tier": 4
         },
         "The Defilers": {
@@ -1879,12 +1874,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8301,
+          "raw": 8457,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5712,
+          "raw": 5868,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -1893,22 +1888,22 @@
           "tier": 3
         }
       },
-      "spec": "Enhancement",
+      "spec": "Elemental Combat",
       "stats": {
         "critters": 53,
-        "deaths": 81,
-        "drinks": 251,
-        "flights": 128,
+        "deaths": 84,
+        "drinks": 261,
+        "flights": 132,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2456,
-        "mana_potions": 10,
-        "mobs": 4125,
-        "quests": 306
+        "killing_blows": 2495,
+        "mana_potions": 12,
+        "mobs": 4163,
+        "quests": 316
       },
-      "xp": 63157
+      "xp": 40159
     },
     "us:dio-nysus": {
       "achievements": {
