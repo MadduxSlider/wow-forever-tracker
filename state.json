@@ -268,12 +268,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798060154000,
+      "last_login": 1798079752000,
       "level": 39,
       "professions": {
         "Cooking": 277,
-        "Enchanting": 207,
-        "First Aid": 178,
+        "Enchanting": 210,
+        "First Aid": 179,
         "Fishing": 225,
         "Tailoring": 140
       },
@@ -292,7 +292,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7496,
+          "raw": 7852,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -327,7 +327,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9678,
+          "raw": 9978,
           "tier": 5
         },
         "Powderfuse": {
@@ -342,12 +342,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7982,
+          "raw": 8113,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17138,
+          "raw": 17270,
           "tier": 5
         }
       },
@@ -356,17 +356,17 @@
         "critters": 29,
         "deaths": 40,
         "drinks": 9,
-        "flights": 101,
+        "flights": 103,
         "food": 108,
         "health_potions": 2,
-        "hearths": 53,
+        "hearths": 54,
         "honorable_kills": 1,
-        "killing_blows": 2542,
+        "killing_blows": 2568,
         "mana_potions": 1,
-        "mobs": 4431,
-        "quests": 374
+        "mobs": 4457,
+        "quests": 377
       },
-      "xp": 18538
+      "xp": 37964
     },
     "us:bannick-greymont": {
       "achievements": {
@@ -1800,12 +1800,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798037676000,
+      "last_login": 1798074756000,
       "level": 36,
       "professions": {
         "Cooking": 1,
         "Engineering": 200,
-        "Mining": 179
+        "Mining": 181
       },
       "race": "Troll",
       "raids": {},
@@ -1822,7 +1822,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2942,
+          "raw": 2943,
+          "tier": 3
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -1842,12 +1847,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2732,
+          "raw": 2733,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2732,
+          "raw": 2733,
           "tier": 3
         },
         "Orgrimmar": {
@@ -1857,12 +1862,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2732,
+          "raw": 2733,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4755,
+          "raw": 4756,
           "tier": 4
         },
         "The Defilers": {
@@ -1888,20 +1893,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 52,
-        "deaths": 79,
-        "drinks": 247,
-        "flights": 125,
+        "critters": 53,
+        "deaths": 81,
+        "drinks": 251,
+        "flights": 128,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2429,
+        "killing_blows": 2456,
         "mana_potions": 10,
-        "mobs": 4100,
+        "mobs": 4125,
         "quests": 306
       },
-      "xp": 50237
+      "xp": 63157
     },
     "us:dio-nysus": {
       "achievements": {
@@ -3198,7 +3203,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798042581000,
+      "last_login": 1798068188000,
       "level": 27,
       "professions": {
         "Alchemy": 115,
@@ -3270,7 +3275,7 @@
       },
       "spec": "Demonology",
       "stats": {
-        "critters": 23,
+        "critters": 24,
         "deaths": 28,
         "drinks": 27,
         "flights": 39,
@@ -3278,7 +3283,7 @@
         "health_potions": 13,
         "hearths": 14,
         "honorable_kills": 1,
-        "killing_blows": 1341,
+        "killing_blows": 1342,
         "mana_potions": 13,
         "mobs": 2116,
         "quests": 193
