@@ -548,7 +548,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798211661000,
+      "last_login": 1798232926000,
       "level": 38,
       "professions": {
         "Blacksmithing": 181,
@@ -572,7 +572,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9538,
+          "raw": 9995,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -597,7 +597,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12621,
+          "raw": 12946,
           "tier": 5
         },
         "Powderfuse": {
@@ -612,12 +612,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11656,
+          "raw": 11812,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22372,
+          "raw": 22528,
           "tier": 6
         }
       },
@@ -631,12 +631,12 @@
         "health_potions": 31,
         "hearths": 78,
         "honorable_kills": 1,
-        "killing_blows": 4836,
+        "killing_blows": 4859,
         "mana_potions": 5,
-        "mobs": 7469,
-        "quests": 447
+        "mobs": 7492,
+        "quests": 451
       },
-      "xp": 38654
+      "xp": 61462
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1388,6 +1388,7 @@
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "62034": "Conqueror of the Wilds",
         "684": "Conqueror of the Lair",
         "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles",
@@ -1457,7 +1458,8 @@
         "Journeyman Alchemist",
         "Novice Druid",
         "Conqueror of the Lair",
-        "Expert Alchemist"
+        "Expert Alchemist",
+        "Conqueror of the Wilds"
       ],
       "gear": {
         "12994": {
@@ -1506,6 +1508,10 @@
         },
         "273637": {
           "name": "Blade of Silverlaine",
+          "quality": "RARE"
+        },
+        "274161": {
+          "name": "Quillord Mail Leggings",
           "quality": "RARE"
         },
         "279842": {
@@ -1557,7 +1563,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797991894000,
+      "last_login": 1798224738000,
       "level": 36,
       "professions": {
         "Blacksmithing": 185,
@@ -1586,7 +1592,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6125,
+          "raw": 6247,
           "tier": 4
         },
         "Earthen Ring": {
@@ -1606,7 +1612,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7944,
+          "raw": 8046,
           "tier": 4
         },
         "Powderfuse": {
@@ -1621,12 +1627,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5776,
+          "raw": 5821,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15457,
+          "raw": 15501,
           "tier": 5
         }
       },
@@ -1638,13 +1644,13 @@
         "flights": 92,
         "food": 16,
         "health_potions": 10,
-        "hearths": 59,
-        "killing_blows": 1854,
+        "hearths": 60,
+        "killing_blows": 1876,
         "mana_potions": 19,
-        "mobs": 3789,
-        "quests": 267
+        "mobs": 3811,
+        "quests": 268
       },
-      "xp": 25109
+      "xp": 38267
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -3900,6 +3906,7 @@
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "62034": "Conqueror of the Wilds",
         "684": "Conqueror of the Lair",
         "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles",
