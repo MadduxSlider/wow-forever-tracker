@@ -479,6 +479,10 @@
           "name": "Bonerust Leggings",
           "quality": "RARE"
         },
+        "271719": {
+          "name": "Furs of the Earthen Ring",
+          "quality": "RARE"
+        },
         "273005": {
           "name": "Satyrskin Cloak",
           "quality": "RARE"
@@ -544,11 +548,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798137729000,
-      "level": 37,
+      "last_login": 1798163681000,
+      "level": 38,
       "professions": {
         "Blacksmithing": 171,
-        "Cooking": 181,
+        "Cooking": 186,
         "First Aid": 213,
         "Fishing": 150,
         "Mining": 216
@@ -568,17 +572,17 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9151,
+          "raw": 9351,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2175,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5175,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1000,
+          "raw": 1450,
           "tier": 3
         },
         "Everlook": {
@@ -593,7 +597,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12383,
+          "raw": 12583,
           "tier": 5
         },
         "Powderfuse": {
@@ -608,12 +612,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11268,
+          "raw": 11618,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21797,
+          "raw": 21922,
           "tier": 6
         }
       },
@@ -622,17 +626,17 @@
         "critters": 77,
         "deaths": 7,
         "drinks": 122,
-        "flights": 170,
+        "flights": 173,
         "food": 59,
         "health_potions": 31,
-        "hearths": 76,
+        "hearths": 77,
         "honorable_kills": 1,
-        "killing_blows": 4788,
+        "killing_blows": 4836,
         "mana_potions": 5,
-        "mobs": 7411,
-        "quests": 431
+        "mobs": 7469,
+        "quests": 440
       },
-      "xp": 71055
+      "xp": 11668
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -3042,12 +3046,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797994544000,
+      "last_login": 1798157513000,
       "level": 35,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 101,
-        "Skinning": 161
+        "Skinning": 162
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3064,7 +3068,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1167,
+          "raw": 1187,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -3074,7 +3078,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5270,
+          "raw": 5395,
           "tier": 4
         },
         "Earthen Ring": {
@@ -3084,12 +3088,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1092,
+          "raw": 1102,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1092,
+          "raw": 1102,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -3099,27 +3103,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5926,
+          "raw": 6051,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1092,
+          "raw": 1102,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1610,
+          "raw": 1620,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7158,
+          "raw": 7208,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6678,
+          "raw": 6728,
           "tier": 4
         },
         "Windshapers": {
@@ -3131,19 +3135,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 63,
-        "deaths": 50,
-        "drinks": 34,
+        "deaths": 54,
+        "drinks": 42,
         "flights": 45,
         "food": 19,
-        "health_potions": 24,
-        "hearths": 13,
+        "health_potions": 35,
+        "hearths": 14,
         "honorable_kills": 1,
-        "killing_blows": 1819,
+        "killing_blows": 1898,
         "mana_potions": 7,
-        "mobs": 4144,
-        "quests": 264
+        "mobs": 4226,
+        "quests": 267
       },
-      "xp": 14543
+      "xp": 45399
     },
     "us:nona-velsargres": {
       "achievements": {
