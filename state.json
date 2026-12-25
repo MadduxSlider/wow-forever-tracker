@@ -548,10 +548,10 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798163681000,
+      "last_login": 1798169896000,
       "level": 38,
       "professions": {
-        "Blacksmithing": 171,
+        "Blacksmithing": 181,
         "Cooking": 186,
         "First Aid": 213,
         "Fishing": 150,
@@ -572,7 +572,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9351,
+          "raw": 9501,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -626,7 +626,7 @@
         "critters": 77,
         "deaths": 7,
         "drinks": 122,
-        "flights": 173,
+        "flights": 175,
         "food": 59,
         "health_potions": 31,
         "hearths": 77,
@@ -634,9 +634,9 @@
         "killing_blows": 4836,
         "mana_potions": 5,
         "mobs": 7469,
-        "quests": 440
+        "quests": 443
       },
-      "xp": 11668
+      "xp": 17454
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -3046,12 +3046,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798157513000,
-      "level": 35,
+      "last_login": 1798177025000,
+      "level": 36,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 101,
-        "Skinning": 162
+        "Skinning": 208
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3063,12 +3063,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -7875,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1187,
+          "raw": 1387,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -3078,7 +3078,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5395,
+          "raw": 5751,
           "tier": 4
         },
         "Earthen Ring": {
@@ -3088,12 +3088,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1102,
+          "raw": 1240,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1102,
+          "raw": 1240,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -3103,27 +3103,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6051,
+          "raw": 6351,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1102,
+          "raw": 1240,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1620,
+          "raw": 1832,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7208,
+          "raw": 7340,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6728,
+          "raw": 6860,
           "tier": 4
         },
         "Windshapers": {
@@ -3135,19 +3135,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 63,
-        "deaths": 54,
-        "drinks": 42,
-        "flights": 45,
+        "deaths": 56,
+        "drinks": 43,
+        "flights": 51,
         "food": 19,
-        "health_potions": 35,
-        "hearths": 14,
+        "health_potions": 36,
+        "hearths": 15,
         "honorable_kills": 1,
-        "killing_blows": 1898,
+        "killing_blows": 2145,
         "mana_potions": 7,
-        "mobs": 4226,
-        "quests": 267
+        "mobs": 4532,
+        "quests": 288
       },
-      "xp": 45399
+      "xp": 51267
     },
     "us:nona-velsargres": {
       "achievements": {
@@ -3569,14 +3569,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1797999659000,
-      "level": 35,
+      "last_login": 1798178278000,
+      "level": 36,
       "professions": {
-        "Alchemy": 217,
+        "Alchemy": 220,
         "Cooking": 25,
-        "First Aid": 195,
+        "First Aid": 216,
         "Fishing": 33,
-        "Herbalism": 205
+        "Herbalism": 206
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3588,17 +3588,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -7750,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1477,
+          "raw": 1577,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5551,
+          "raw": 5876,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3613,12 +3613,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1402,
+          "raw": 1452,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1402,
+          "raw": 1452,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -3628,27 +3628,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5813,
+          "raw": 5988,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1402,
+          "raw": 1452,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2055,
+          "raw": 2105,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7602,
+          "raw": 7702,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5928,
+          "raw": 6028,
           "tier": 4
         },
         "Windshapers": {
@@ -3661,18 +3661,18 @@
       "stats": {
         "critters": 49,
         "deaths": 24,
-        "drinks": 129,
-        "flights": 88,
+        "drinks": 135,
+        "flights": 91,
         "food": 12,
         "health_potions": 21,
         "hearths": 22,
         "honorable_kills": 1,
-        "killing_blows": 1333,
-        "mana_potions": 30,
-        "mobs": 4234,
-        "quests": 276
+        "killing_blows": 1408,
+        "mana_potions": 34,
+        "mobs": 4378,
+        "quests": 283
       },
-      "xp": 61178
+      "xp": 38028
     },
     "us:tired-mexican": {
       "achievements": {
