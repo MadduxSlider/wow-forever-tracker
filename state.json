@@ -3439,7 +3439,8 @@
     "us:shae-theslay": {
       "achievements": {
         "62006": "Novice Shaman",
-        "62012": "Journeyman Alchemist"
+        "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist"
       },
       "boss_kills": {
         "1092": {
@@ -3487,7 +3488,8 @@
       "dungeons": {},
       "earned_achievements": [
         "Journeyman Alchemist",
-        "Novice Shaman"
+        "Novice Shaman",
+        "Expert Alchemist"
       ],
       "gear": {
         "10399": {
@@ -3575,14 +3577,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798178278000,
-      "level": 36,
+      "last_login": 1798268097000,
+      "level": 37,
       "professions": {
-        "Alchemy": 220,
+        "Alchemy": 225,
         "Cooking": 25,
         "First Aid": 216,
         "Fishing": 33,
-        "Herbalism": 206
+        "Herbalism": 220
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3604,7 +3606,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5876,
+          "raw": 6126,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3634,7 +3636,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5988,
+          "raw": 6576,
           "tier": 4
         },
         "Powderfuse": {
@@ -3649,12 +3651,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7702,
+          "raw": 7952,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6028,
+          "raw": 6691,
           "tier": 4
         },
         "Windshapers": {
@@ -3665,20 +3667,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 49,
-        "deaths": 24,
-        "drinks": 135,
-        "flights": 91,
-        "food": 12,
-        "health_potions": 21,
+        "critters": 50,
+        "deaths": 27,
+        "drinks": 139,
+        "flights": 95,
+        "food": 13,
+        "health_potions": 22,
         "hearths": 22,
         "honorable_kills": 1,
-        "killing_blows": 1408,
-        "mana_potions": 34,
-        "mobs": 4378,
-        "quests": 283
+        "killing_blows": 1590,
+        "mana_potions": 35,
+        "mobs": 4589,
+        "quests": 298
       },
-      "xp": 38028
+      "xp": 7807
     },
     "us:tired-mexican": {
       "achievements": {
@@ -3881,7 +3883,8 @@
     "kiki": {
       "achievements": {
         "62006": "Novice Shaman",
-        "62012": "Journeyman Alchemist"
+        "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist"
       },
       "mounts": {
         "3111": "Cerulean Prideclaw"
