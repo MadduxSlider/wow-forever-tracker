@@ -3448,7 +3448,8 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
-        "62013": "Expert Alchemist"
+        "62013": "Expert Alchemist",
+        "761": "Explore Arathi Highlands"
       },
       "boss_kills": {
         "1092": {
@@ -3497,7 +3498,8 @@
       "earned_achievements": [
         "Journeyman Alchemist",
         "Novice Shaman",
-        "Expert Alchemist"
+        "Expert Alchemist",
+        "Explore Arathi Highlands"
       ],
       "gear": {
         "10399": {
@@ -3585,14 +3587,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798339215000,
+      "last_login": 1798352204000,
       "level": 37,
       "professions": {
         "Alchemy": 225,
         "Cooking": 25,
-        "First Aid": 216,
+        "First Aid": 225,
         "Fishing": 33,
-        "Herbalism": 220
+        "Herbalism": 225
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3604,17 +3606,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7750,
+          "raw": -7875,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1577,
+          "raw": 1602,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6126,
+          "raw": 6256,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3629,12 +3631,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1452,
+          "raw": 1465,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1452,
+          "raw": 1465,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -3644,27 +3646,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6576,
+          "raw": 6771,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1452,
+          "raw": 1465,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2105,
+          "raw": 2117,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7952,
+          "raw": 8007,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6691,
+          "raw": 6746,
           "tier": 4
         },
         "Windshapers": {
@@ -3676,19 +3678,19 @@
       "spec": "Elemental Combat",
       "stats": {
         "critters": 50,
-        "deaths": 27,
-        "drinks": 142,
-        "flights": 98,
-        "food": 14,
-        "health_potions": 22,
+        "deaths": 29,
+        "drinks": 143,
+        "flights": 100,
+        "food": 17,
+        "health_potions": 23,
         "hearths": 22,
         "honorable_kills": 1,
-        "killing_blows": 1644,
+        "killing_blows": 1732,
         "mana_potions": 36,
-        "mobs": 4768,
-        "quests": 303
+        "mobs": 4858,
+        "quests": 311
       },
-      "xp": 35924
+      "xp": 58369
     },
     "us:tired-mexican": {
       "achievements": {
@@ -3892,7 +3894,8 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
-        "62013": "Expert Alchemist"
+        "62013": "Expert Alchemist",
+        "761": "Explore Arathi Highlands"
       },
       "mounts": {
         "3111": "Cerulean Prideclaw"
