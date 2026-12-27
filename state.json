@@ -1730,7 +1730,7 @@
         },
         "6139": {
           "boss": "Charlga Razorflank",
-          "count": 1,
+          "count": 2,
           "instance": "Razorfen Kraul"
         },
         "63570": {
@@ -1812,12 +1812,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798150672000,
-      "level": 37,
+      "last_login": 1798334886000,
+      "level": 38,
       "professions": {
         "Cooking": 1,
-        "Engineering": 205,
-        "Mining": 181
+        "Engineering": 206,
+        "Mining": 187
       },
       "race": "Troll",
       "raids": {},
@@ -1834,7 +1834,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3018,
+          "raw": 3028,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -1854,12 +1854,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2808,
+          "raw": 2813,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2820,
+          "raw": 2825,
           "tier": 3
         },
         "Orgrimmar": {
@@ -1869,12 +1869,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2808,
+          "raw": 2813,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4893,
+          "raw": 4898,
           "tier": 4
         },
         "The Defilers": {
@@ -1900,20 +1900,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 53,
+        "critters": 57,
         "deaths": 84,
-        "drinks": 261,
-        "flights": 132,
+        "drinks": 281,
+        "flights": 137,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2495,
-        "mana_potions": 12,
-        "mobs": 4163,
-        "quests": 316
+        "killing_blows": 2673,
+        "mana_potions": 13,
+        "mobs": 4429,
+        "quests": 323
       },
-      "xp": 40159
+      "xp": 9726
     },
     "us:dio-nysus": {
       "achievements": {
@@ -3060,12 +3060,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798325966000,
+      "last_login": 1798335102000,
       "level": 37,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 101,
-        "Skinning": 218
+        "Skinning": 225
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -3092,7 +3092,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5751,
+          "raw": 5753,
           "tier": 4
         },
         "Earthen Ring": {
@@ -3117,7 +3117,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6351,
+          "raw": 6361,
           "tier": 4
         },
         "Powderfuse": {
@@ -3132,12 +3132,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7340,
+          "raw": 7342,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7010,
+          "raw": 7012,
           "tier": 4
         },
         "Windshapers": {
@@ -3148,20 +3148,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 63,
-        "deaths": 56,
-        "drinks": 44,
+        "critters": 68,
+        "deaths": 57,
+        "drinks": 45,
         "flights": 53,
         "food": 19,
         "health_potions": 39,
         "hearths": 16,
         "honorable_kills": 1,
-        "killing_blows": 2221,
+        "killing_blows": 2293,
         "mana_potions": 7,
-        "mobs": 4665,
-        "quests": 289
+        "mobs": 4831,
+        "quests": 300
       },
-      "xp": 4314
+      "xp": 47925
     },
     "us:nona-velsargres": {
       "achievements": {
@@ -3585,7 +3585,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798326724000,
+      "last_login": 1798339215000,
       "level": 37,
       "professions": {
         "Alchemy": 225,
