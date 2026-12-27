@@ -1812,12 +1812,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798388545000,
+      "last_login": 1798403685000,
       "level": 38,
       "professions": {
         "Cooking": 1,
         "Engineering": 206,
-        "Mining": 187
+        "Mining": 191
       },
       "race": "Troll",
       "raids": {},
@@ -1834,7 +1834,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3103,
+          "raw": 3358,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -1844,7 +1844,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 9525,
+          "raw": 9750,
           "tier": 5
         },
         "Earthen Ring": {
@@ -1853,14 +1853,14 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2850,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3105,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2863,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3118,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
@@ -1868,13 +1868,13 @@
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2850,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3360,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4936,
+          "raw": 5191,
           "tier": 4
         },
         "The Defilers": {
@@ -1901,19 +1901,19 @@
       "spec": "Elemental Combat",
       "stats": {
         "critters": 57,
-        "deaths": 84,
-        "drinks": 283,
-        "flights": 141,
+        "deaths": 86,
+        "drinks": 293,
+        "flights": 143,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2692,
-        "mana_potions": 13,
-        "mobs": 4449,
-        "quests": 326
+        "killing_blows": 2772,
+        "mana_potions": 15,
+        "mobs": 4568,
+        "quests": 334
       },
-      "xp": 20850
+      "xp": 55526
     },
     "us:dio-nysus": {
       "achievements": {
@@ -3060,8 +3060,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798335102000,
-      "level": 37,
+      "last_login": 1798403607000,
+      "level": 38,
       "professions": {
         "Cooking": 1,
         "Leatherworking": 101,
@@ -3082,7 +3082,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1472,
+          "raw": 1722,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -3102,12 +3102,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1532,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1532,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -3122,12 +3122,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1782,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1875,
+          "raw": 2125,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -3149,19 +3149,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 68,
-        "deaths": 57,
-        "drinks": 45,
-        "flights": 53,
-        "food": 19,
-        "health_potions": 39,
+        "deaths": 60,
+        "drinks": 47,
+        "flights": 54,
+        "food": 21,
+        "health_potions": 40,
         "hearths": 16,
         "honorable_kills": 1,
-        "killing_blows": 2293,
+        "killing_blows": 2338,
         "mana_potions": 7,
-        "mobs": 4831,
-        "quests": 300
+        "mobs": 4959,
+        "quests": 308
       },
-      "xp": 47925
+      "xp": 16468
     },
     "us:nona-velsargres": {
       "achievements": {
