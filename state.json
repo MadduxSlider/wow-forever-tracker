@@ -1401,6 +1401,11 @@
           "count": 2,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -1440,6 +1445,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Paladin",
@@ -1554,6 +1564,10 @@
           "name": "Arctic Buckler",
           "quality": "RARE"
         },
+        "7719": {
+          "name": "Raging Berserker's Helm",
+          "quality": "RARE"
+        },
         "9461": {
           "name": "Charged Gear of the Knight",
           "quality": "RARE"
@@ -1563,8 +1577,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798224738000,
-      "level": 36,
+      "last_login": 1798484028000,
+      "level": 38,
       "professions": {
         "Blacksmithing": 185,
         "Cooking": 21,
@@ -1582,17 +1596,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -8250,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1528,
+          "raw": 1745,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6247,
+          "raw": 6300,
           "tier": 4
         },
         "Earthen Ring": {
@@ -1602,37 +1616,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1451,
+          "raw": 1559,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1451,
+          "raw": 1559,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8046,
+          "raw": 8257,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1451,
+          "raw": 1559,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2324,
+          "raw": 2433,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5821,
+          "raw": 5874,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15501,
+          "raw": 15554,
           "tier": 5
         }
       },
@@ -1640,17 +1654,17 @@
       "stats": {
         "critters": 48,
         "deaths": 9,
-        "drinks": 49,
-        "flights": 92,
-        "food": 16,
+        "drinks": 59,
+        "flights": 96,
+        "food": 19,
         "health_potions": 10,
-        "hearths": 60,
-        "killing_blows": 1876,
-        "mana_potions": 19,
-        "mobs": 3811,
-        "quests": 268
+        "hearths": 64,
+        "killing_blows": 2012,
+        "mana_potions": 28,
+        "mobs": 4390,
+        "quests": 275
       },
-      "xp": 38267
+      "xp": 21241
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -1812,11 +1826,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798422377000,
+      "last_login": 1798475855000,
       "level": 38,
       "professions": {
         "Cooking": 1,
-        "Engineering": 206,
+        "Engineering": 207,
         "Mining": 191
       },
       "race": "Troll",
@@ -1903,7 +1917,7 @@
         "critters": 57,
         "deaths": 89,
         "drinks": 297,
-        "flights": 145,
+        "flights": 148,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
@@ -3173,6 +3187,11 @@
         "847": "Explore Stonetalon Mountains"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "6137": {
           "boss": "Aku'mai",
           "count": 1,
@@ -3202,6 +3221,10 @@
           "name": "Rotmender's Leggings",
           "quality": "RARE"
         },
+        "273457": {
+          "name": "Sorcerer Collar",
+          "quality": "RARE"
+        },
         "286979": {
           "name": "Rotmender's Gloves",
           "quality": "RARE"
@@ -3219,10 +3242,10 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798422785000,
-      "level": 27,
+      "last_login": 1798482182000,
+      "level": 28,
       "professions": {
-        "Alchemy": 115,
+        "Alchemy": 118,
         "Herbalism": 136
       },
       "race": "Undead",
@@ -3240,12 +3263,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4562,
+          "raw": 4637,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Friendly",
-          "raw": 5000,
+          "raw": 5175,
           "tier": 4
         },
         "Earthen Ring": {
@@ -3265,7 +3288,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4637,
+          "raw": 4712,
           "tier": 4
         },
         "Powderfuse": {
@@ -3280,31 +3303,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3457,
+          "raw": 3532,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15127,
+          "raw": 15427,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
-        "critters": 25,
-        "deaths": 28,
+        "critters": 31,
+        "deaths": 29,
         "drinks": 27,
-        "flights": 39,
-        "food": 20,
+        "flights": 41,
+        "food": 22,
         "health_potions": 13,
-        "hearths": 14,
+        "hearths": 15,
         "honorable_kills": 1,
-        "killing_blows": 1343,
+        "killing_blows": 1371,
         "mana_potions": 13,
-        "mobs": 2116,
-        "quests": 193
+        "mobs": 2238,
+        "quests": 196
       },
-      "xp": 20210
+      "xp": 4487
     },
     "us:pocus-below": {
       "achievements": {
