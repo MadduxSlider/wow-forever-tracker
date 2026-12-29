@@ -933,13 +933,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798495310000,
-      "level": 26,
+      "last_login": 1798562703000,
+      "level": 27,
       "professions": {
         "Alchemy": 150,
         "Cooking": 1,
         "First Aid": 80,
-        "Herbalism": 151
+        "Herbalism": 153
       },
       "race": "Undead",
       "raids": {},
@@ -956,7 +956,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3575,
+          "raw": 3693,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -976,7 +976,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4775,
+          "raw": 5006,
           "tier": 4
         },
         "Powderfuse": {
@@ -990,13 +990,13 @@
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2945,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3063,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12390,
+          "raw": 12752,
           "tier": 5
         }
       },
@@ -1004,15 +1004,15 @@
       "stats": {
         "critters": 10,
         "deaths": 12,
-        "flights": 15,
+        "flights": 16,
         "food": 3,
         "health_potions": 5,
-        "hearths": 11,
-        "killing_blows": 1035,
-        "mobs": 1572,
-        "quests": 172
+        "hearths": 12,
+        "killing_blows": 1166,
+        "mobs": 1703,
+        "quests": 177
       },
-      "xp": 1156
+      "xp": 745
     },
     "us:cora-avatar": {
       "achievements": {
@@ -1852,7 +1852,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798475855000,
+      "last_login": 1798565888000,
       "level": 38,
       "professions": {
         "Cooking": 1,
@@ -1943,7 +1943,7 @@
         "critters": 57,
         "deaths": 89,
         "drinks": 297,
-        "flights": 148,
+        "flights": 149,
         "food": 13,
         "health_potions": 25,
         "hearths": 23,
@@ -1951,9 +1951,9 @@
         "killing_blows": 2780,
         "mana_potions": 15,
         "mobs": 4575,
-        "quests": 337
+        "quests": 338
       },
-      "xp": 60606
+      "xp": 61241
     },
     "us:dio-nysus": {
       "achievements": {
@@ -3272,10 +3272,10 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798496830000,
+      "last_login": 1798564644000,
       "level": 28,
       "professions": {
-        "Alchemy": 133,
+        "Alchemy": 137,
         "Herbalism": 140
       },
       "race": "Undead",
@@ -3293,7 +3293,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4737,
+          "raw": 4787,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3318,7 +3318,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4812,
+          "raw": 4862,
           "tier": 4
         },
         "Powderfuse": {
@@ -3333,12 +3333,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3745,
+          "raw": 3795,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15715,
+          "raw": 15915,
           "tier": 5
         }
       },
@@ -3347,7 +3347,7 @@
         "critters": 31,
         "deaths": 33,
         "drinks": 27,
-        "flights": 42,
+        "flights": 43,
         "food": 23,
         "health_potions": 16,
         "hearths": 15,
@@ -3355,9 +3355,9 @@
         "killing_blows": 1402,
         "mana_potions": 14,
         "mobs": 2313,
-        "quests": 199
+        "quests": 201
       },
-      "xp": 25501
+      "xp": 33916
     },
     "us:pocus-below": {
       "achievements": {
