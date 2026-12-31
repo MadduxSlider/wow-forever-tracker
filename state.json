@@ -272,13 +272,13 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798672383000,
+      "last_login": 1798739122000,
       "level": 42,
       "professions": {
-        "Cooking": 277,
-        "Enchanting": 222,
+        "Cooking": 300,
+        "Enchanting": 224,
         "First Aid": 212,
-        "Fishing": 225,
+        "Fishing": 251,
         "Tailoring": 149
       },
       "race": "Undead",
@@ -305,9 +305,9 @@
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Friendly",
-          "raw": 5525,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9525,
+          "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -365,7 +365,7 @@
         "critters": 50,
         "deaths": 41,
         "drinks": 12,
-        "flights": 110,
+        "flights": 116,
         "food": 128,
         "health_potions": 6,
         "hearths": 60,
@@ -373,7 +373,7 @@
         "killing_blows": 3020,
         "mana_potions": 2,
         "mobs": 5192,
-        "quests": 416
+        "quests": 417
       },
       "xp": 47788
     },
@@ -442,6 +442,14 @@
         "Explore Thousand Needles"
       ],
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10331": {
+          "name": "Scarlet Gauntlets",
+          "quality": "RARE"
+        },
         "10333": {
           "name": "Scarlet Wristguards",
           "quality": "RARE"
@@ -571,14 +579,14 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798683598000,
+      "last_login": 1798736938000,
       "level": 40,
       "professions": {
         "Blacksmithing": 182,
         "Cooking": 189,
         "First Aid": 221,
         "Fishing": 150,
-        "Mining": 223
+        "Mining": 226
       },
       "race": "Undead",
       "raids": {},
@@ -595,7 +603,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10401,
+          "raw": 10463,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -620,7 +628,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13596,
+          "raw": 13658,
           "tier": 5
         },
         "Powderfuse": {
@@ -635,12 +643,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12443,
+          "raw": 12506,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23310,
+          "raw": 23560,
           "tier": 6
         }
       },
@@ -654,12 +662,12 @@
         "health_potions": 33,
         "hearths": 83,
         "honorable_kills": 1,
-        "killing_blows": 5200,
+        "killing_blows": 5221,
         "mana_potions": 6,
-        "mobs": 8232,
-        "quests": 473
+        "mobs": 8253,
+        "quests": 475
       },
-      "xp": 46324
+      "xp": 52158
     },
     "us:belgara-bluemoon": {
       "achievements": {
@@ -1198,6 +1206,10 @@
           "name": "Leech Pants",
           "quality": "RARE"
         },
+        "7513": {
+          "name": "Ragefire Wand",
+          "quality": "RARE"
+        },
         "9452": {
           "name": "Hydrocane",
           "quality": "RARE"
@@ -1207,8 +1219,8 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798685285000,
-      "level": 39,
+      "last_login": 1798730746000,
+      "level": 40,
       "professions": {
         "Cooking": 225,
         "Enchanting": 150,
@@ -1269,6 +1281,11 @@
           "raw": 3932,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 10733,
@@ -1284,17 +1301,17 @@
       "stats": {
         "critters": 86,
         "deaths": 25,
-        "drinks": 646,
-        "flights": 60,
-        "food": 98,
-        "health_potions": 14,
+        "drinks": 648,
+        "flights": 63,
+        "food": 104,
+        "health_potions": 15,
         "hearths": 29,
-        "killing_blows": 2099,
+        "killing_blows": 2144,
         "mana_potions": 1,
-        "mobs": 5106,
-        "quests": 287
+        "mobs": 5151,
+        "quests": 298
       },
-      "xp": 81480
+      "xp": 47848
     },
     "us:d%C3%A6mon-targ%C3%A2ryen": {
       "achievements": {
@@ -1632,6 +1649,10 @@
           "name": "Raging Berserker's Helm",
           "quality": "RARE"
         },
+        "7721": {
+          "name": "Hand of Righteousness",
+          "quality": "RARE"
+        },
         "7722": {
           "name": "Triune Amulet",
           "quality": "RARE"
@@ -1653,7 +1674,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798643576000,
+      "last_login": 1798736428000,
       "level": 39,
       "professions": {
         "Blacksmithing": 185,
@@ -1920,7 +1941,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798686753000,
+      "last_login": 1798731873000,
       "level": 39,
       "professions": {
         "Cooking": 1,
@@ -1944,11 +1965,6 @@
           "name": "Friendly",
           "raw": 3463,
           "tier": 4
-        },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
@@ -2015,15 +2031,15 @@
       "stats": {
         "critters": 60,
         "deaths": 89,
-        "drinks": 313,
+        "drinks": 315,
         "flights": 154,
         "food": 13,
-        "health_potions": 25,
+        "health_potions": 26,
         "hearths": 23,
         "honorable_kills": 237,
-        "killing_blows": 2855,
+        "killing_blows": 2869,
         "mana_potions": 15,
-        "mobs": 4884,
+        "mobs": 4899,
         "quests": 346
       },
       "xp": 52487
