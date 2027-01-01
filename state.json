@@ -59,7 +59,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798692002000,
+      "last_login": 1798771586000,
       "level": 24,
       "professions": {
         "Cooking": 2,
@@ -1413,12 +1413,12 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798679440000,
-      "level": 23,
+      "last_login": 1798772206000,
+      "level": 24,
       "professions": {
         "Blacksmithing": 150,
         "Cooking": 49,
-        "First Aid": 69,
+        "First Aid": 70,
         "Fishing": 52,
         "Mining": 140
       },
@@ -1432,12 +1432,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1096,
+          "raw": 1271,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3790,
+          "raw": 3905,
           "tier": 4
         },
         "Earthen Ring": {
@@ -1447,12 +1447,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1096,
+          "raw": 1271,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1096,
+          "raw": 1271,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -1462,27 +1462,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4915,
+          "raw": 5142,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1096,
+          "raw": 1271,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2067,
+          "raw": 2417,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4660,
+          "raw": 5007,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2390,
+          "raw": 2505,
           "tier": 3
         },
         "Windshapers": {
@@ -1494,16 +1494,16 @@
       "spec": "Protection",
       "stats": {
         "critters": 5,
-        "deaths": 19,
-        "flights": 14,
-        "food": 48,
+        "deaths": 21,
+        "flights": 19,
+        "food": 49,
         "health_potions": 15,
-        "hearths": 19,
-        "killing_blows": 1109,
-        "mobs": 1360,
-        "quests": 176
+        "hearths": 21,
+        "killing_blows": 1114,
+        "mobs": 1370,
+        "quests": 187
       },
-      "xp": 18567
+      "xp": 4822
     },
     "us:dahkniss-pally": {
       "achievements": {
@@ -1536,7 +1536,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 7,
+          "count": 8,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -1581,7 +1581,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 7,
+          "count": 8,
           "instance": "Scarlet Monastery"
         }
       },
@@ -1713,6 +1713,10 @@
           "name": "Triune Amulet",
           "quality": "RARE"
         },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
+        },
         "7724": {
           "name": "Gauntlets of Divinity",
           "quality": "RARE"
@@ -1730,7 +1734,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798752046000,
+      "last_login": 1798772458000,
       "level": 39,
       "professions": {
         "Blacksmithing": 185,
@@ -1812,12 +1816,12 @@
         "food": 19,
         "health_potions": 10,
         "hearths": 69,
-        "killing_blows": 2082,
+        "killing_blows": 2095,
         "mana_potions": 30,
-        "mobs": 4833,
+        "mobs": 4939,
         "quests": 278
       },
-      "xp": 17036
+      "xp": 37248
     },
     "us:daxii-highwind": {
       "achievements": {},
@@ -2248,7 +2252,7 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798685620000,
+      "last_login": 1798770327000,
       "level": 37,
       "professions": {
         "Alchemy": 237,
@@ -3475,11 +3479,11 @@
           "quality": "RARE"
         }
       },
-      "last_login": 1798748912000,
+      "last_login": 1798760632000,
       "level": 29,
       "professions": {
         "Alchemy": 140,
-        "Herbalism": 143
+        "Herbalism": 144
       },
       "race": "Undead",
       "raids": {},
@@ -3496,7 +3500,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5062,
+          "raw": 5156,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3521,7 +3525,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5175,
+          "raw": 5362,
           "tier": 4
         },
         "Powderfuse": {
@@ -3536,31 +3540,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3995,
+          "raw": 4088,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16527,
+          "raw": 16808,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
         "critters": 31,
-        "deaths": 36,
-        "drinks": 28,
-        "flights": 48,
-        "food": 26,
-        "health_potions": 18,
+        "deaths": 40,
+        "drinks": 29,
+        "flights": 49,
+        "food": 28,
+        "health_potions": 19,
         "hearths": 15,
         "honorable_kills": 1,
-        "killing_blows": 1526,
-        "mana_potions": 15,
-        "mobs": 2574,
-        "quests": 207
+        "killing_blows": 1532,
+        "mana_potions": 16,
+        "mobs": 2591,
+        "quests": 211
       },
-      "xp": 29971
+      "xp": 40214
     },
     "us:pocus-below": {
       "achievements": {
